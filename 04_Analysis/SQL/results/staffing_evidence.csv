@@ -1,0 +1,8 @@
+id,survey_year,metric,status,value_pct,sample_size,limitations,source_id,publisher
+W01,2026,Pengurangan agen karena AI,Sudah terjadi,21,275,Proporsi pimpinan yang melaporkan pengurangan.,S42,Gartner
+W02,2026,Rata-rata pengurangan agen,Sudah terjadi,16.7,,Hanya organisasi yang mengurangi agen dalam 18 bulan sebelumnya. Ukuran subkelompok tidak tersedia.,S42,Gartner
+W03,2026,Merekrut kembali setelah pengurangan,Sudah terjadi,7,275,"Persentase responden, bukan proporsi agen yang kembali.",S42,Gartner
+W04,2026,Berencana merekrut kembali,Rencana,11,275,Horizon 18 bulan mendatang. Jangan ditambahkan ke realisasi.,S42,Gartner
+W05,2026,Memindahkan agen ke peran lain,Berjalan,71,275,Perubahan peran dalam fungsi layanan. Bukan pemutusan kerja.,S42,Gartner
+W06,2026,Mengharapkan kenaikan volume pekerjaan,Ekspektasi,64,250,Pembeli BPO sampai akhir 2027. Bukan laju pertumbuhan volume.,S15,ISG
+W07,2026,Mengharapkan kenaikan staf alih daya,Ekspektasi,40,250,Pembeli BPO sampai akhir 2027. Tidak mengukur besaran perubahan staf.,S15,ISG

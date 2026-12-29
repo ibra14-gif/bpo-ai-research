@@ -1,0 +1,17 @@
+report_year,adoption_stage,link_status,event_count,organizations_in_group,known_start_years
+2023,Peluncuran,linked,1,1,0
+2023,Pilot,linked,1,1,0
+2024,Internal,linked,1,1,0
+2024,Internal,outside_group_sample,1,1,1
+2024,Peluncuran,linked,1,1,0
+2024,Produksi klien,linked,1,1,0
+2024,Produksi klien,outside_group_sample,1,1,0
+2025,Akuisisi,linked,1,1,0
+2025,Internal,linked,1,1,0
+2025,Kemitraan,linked,1,1,0
+2025,Peluncuran,outside_group_sample,1,1,0
+2025,Penawaran,linked,1,1,0
+2025,Pilot,linked,1,1,0
+2025,Produksi klien,linked,2,2,0
+2026,Peluncuran,outside_group_sample,1,1,0
+2026,Produksi klien,outside_period,1,1,0

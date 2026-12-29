@@ -1,0 +1,5 @@
+event_id,company_name,report_year,implementation_year,initiative,adoption_stage,notes,event_source,metric_id,metric,value,upper_value,value_unit,qualifier,measurement_year,metric_source
+AI014,Infomedia Nusantara,2024,,Infomedia 3A,Produksi klien,Klaim batas atas. Angka khusus AI tidak dipisahkan dari otomasi dan analitik.,S17,M021,Pertumbuhan trafik dengan SDM tetap,0.3,,fraction,Hingga,,S17
+AI014,Infomedia Nusantara,2024,,Infomedia 3A,Produksi klien,Klaim batas atas. Angka khusus AI tidak dipisahkan dari otomasi dan analitik.,S17,M022,Peningkatan produktivitas agen,0.2,,fraction,Hingga,,S17
+AI015,TP Indonesia,2025,,TP.ai FAB Indonesia,Peluncuran,Demo di Jakarta. Jangan salin KPI global sebagai hasil Indonesia.,S33,,,,,,,,
+AI016,Transcosmos Indonesia,2026,,trans-AI Chat,Peluncuran,S35 mengonfirmasi tahun pengumuman grup. Satu produk dihitung sekali.,S34,,,,,,,,

@@ -1,0 +1,6 @@
+company_id,company_name,currency,revenue_2020,revenue_2025,revenue_cagr_pct,growth_2025_pct,margin_2025_pct,margin_change_2020_2025_pp,rpe_2025,basis_2025,rpe_growth_2025_pct,rpe_change_2020_2025_pct
+TASK,TaskUs,USD,478046000,1183547000,19.879,18.9512,11.8817,1.3537,18069.42,approximate,7.1469,-10.7955
+CNXC,Concentrix,USD,4719534000,9825771000,15.796,2.1507,-9.3446,-15.8868,21595.1,approximate,1.0281,23.5435
+TP,Teleperformance,EUR,5732000000,10209000000,12.2368,-0.6907,10.334,0.6515,21023.22,reported,0.1032,40.5581
+G,Genpact,USD,3709377000,5079879000,6.4904,6.5603,14.7682,2.941,,lower_bound,,
+TTEC,TTEC Holdings,USD,1949248000,2136899000,1.8552,-3.202,-5.482,-15.9831,41899.98,approximate,-1.304,31.1223

@@ -1,0 +1,20 @@
+﻿# Release review · 29 December 2026
+
+## Scope
+
+The secondary study covers five global groups and selected Indonesian disclosures. The project contains the planned Day 10–21 analytical and editorial materials. No practitioner supplied primary data. No external messages, uploads or publication were part of this local release.
+
+| Deliverable | Review performed | Remaining boundary |
+|---|---|---|
+| [SQL](04_Analysis/SQL/README.md) and [notebook](04_Analysis/Python/BPO_EDA.ipynb) | Rebuilt 30 group-years, 25 growth rates, 28 worker ratios and 22 annual changes. Checked three SVG charts. | Python executed the cells directly. Interactive Jupyter was not required. |
+| [Model](04_Analysis/Excel/Contract_Model.xlsx) | Tested 95%, 85% and zero acceptance, a missing capacity input and a restored baseline in HyperFormula. Reconciled 12 contributions to independent arithmetic. | ExcelJS export and cached formulas. Native Excel recalculation remains untested. |
+| [Dashboard](06_Visualization/README.md) | Browser checks covered the 2020 growth gap, three Indonesian activities and 85% acceptance. Power BI field references and 17 definition files checked separately. | Power BI Desktop was unavailable. Verify rendering and refresh in Desktop before distributing the PBIP as a tested product. |
+| [Report](07_Final_Report/Research_Report.pdf) and [brief](07_Final_Report/Executive_Summary.pdf) | Reviewed the rendered 17-page report and extracted the executive page as a one-page brief. | Verification records document the sources used. No independent audit of corporate claims or full live URL recheck. |
+| [Slides](08_Presentation/Executive_Deck.pptx) | Reviewed a browser layout preview, 11 slides, source notes and package XML. | Local PowerPoint rendering remains untested. |
+| [Portfolio](index.html) and [post drafts](09_LinkedIn_Content/Posts.md) | Checked local entry points and separated scenario amounts from reported financial data. | No GitHub push, website deployment or LinkedIn posting. |
+
+## Reproduction and sharing
+
+Run the commands in [README](README.md) in sequence. The final check tests this specific snapshot. Review the expected figures when extending the period. Files in the interview results folder, source report PDFs and the three imported research texts stay local by default. Early research notes may link to these local copies. The final report names the original publishers and links to the public sources.
+
+Review the model assumptions before using them for a real contract. No company supplied the illustrative prices, service volumes or technology costs. The [interview protocol](05_Primary_Research/Interview_Guide/Guide.md) covers consent and evidence collection for a future update.

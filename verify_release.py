@@ -1,0 +1,75 @@
+﻿"""Offline checks for the published snapshot. Run from the project root."""
+from pathlib import Path
+import json, re, csv, zipfile
+import xml.etree.ElementTree as ET
+
+def check(test, message):
+    if not test:
+        raise ValueError(message)
+
+def read(p):
+    return Path(p).read_text(encoding='utf-8-sig')
+
+def rows(p):
+    with Path(p).open(encoding='utf-8-sig',newline='') as f:
+        return list(csv.DictReader(f))
+
+for name in ('README.md','index.html','06_Visualization/README.md','04_Analysis/Business_Analysis.md','QA.md'):
+    for href in re.findall(r'(?:\]\(|href="|src=")([^")]+)',read(name)):
+        if not href.startswith(('http','#')):
+            check((Path(name).parent/href.split('#')[0]).is_file(),href)
+annual=rows('04_Analysis/SQL/results/annual_performance.csv')
+check(len(annual)==30 and sum(bool(x['rpe_growth_pct']) for x in annual)==22,'annual')
+check(sum(int(x['reported_events']) for x in annual)==12,'events')
+trends=rows('04_Analysis/SQL/results/company_trends.csv')
+check(max(trends,key=lambda r:float(r['revenue_cagr_pct']))['company_id']=='TASK','growth')
+check(max(trends,key=lambda r:float(r['margin_2025_pct']))['company_id']=='G','margin')
+nb=json.loads(read('04_Analysis/Python/BPO_EDA.ipynb'))
+figures=[o['data']['image/svg+xml'] for c in nb['cells'] for o in c.get('outputs',[]) if 'data' in o]
+check(len(figures)==3,'EDA')
+for fig in figures: ET.fromstring(fig)
+for name,expected in [('Research_Report',17),('Executive_Summary',1)]:
+    pdf=Path('07_Final_Report',name+'.pdf').read_bytes()
+    check(len(re.findall(rb'/Type\s*/Page\b',pdf))==expected,name)
+with zipfile.ZipFile('08_Presentation/Executive_Deck.pptx') as deck:
+    check(deck.testzip() is None,'PPTX archive')
+    slides=[p for p in deck.namelist() if re.fullmatch('ppt/slides/slide[0-9]+.xml',p)]
+    check(len(slides)==11,'deck count')
+    for i in range(1,12):
+        s=ET.fromstring(deck.read(f'ppt/notesSlides/notesSlide{i}.xml'))
+        check(len(s.findall('.//{*}buChar'))==2 and 'Sources' in ''.join(s.itertext()),i)
+with zipfile.ZipFile('04_Analysis/Excel/Contract_Model.xlsx') as z:
+    check(z.testzip() is None,'model archive')
+    formulas=0
+    for i in range(1,4):
+        s=ET.fromstring(z.read(f'xl/worksheets/sheet{i}.xml'))
+        cells=s.findall('.//{*}c')
+        for c in cells:
+            if c.find('{*}f') is not None:
+                formulas+=1
+                check(c.get('t')!='e' and c.findtext('{*}v') is not None,c.get('r'))
+        if i==1:
+            values={c.get('r'):c.findtext('{*}v') for c in cells}
+            for j,(a,q) in enumerate([(0,1),(.2,.95),(.2,.85),(.4,.95)]):
+                cost=700*(1-a)+150+40*(a>0)+200*a
+                for k,rev in enumerate((1000*(1-a),950*q,400+500*q)):
+                    cell='CDEF'[j]+str(12+k)
+                    check(abs(float(values[cell])-(rev-cost))<1e-6,cell)
+    check(formulas==206,formulas)
+bi=Path('06_Visualization/Power_BI')
+model=json.loads(read(bi/'BPO.SemanticModel/model.bim'))['model']
+fields={t['name']:{c['name'] for c in t['columns']} for t in model['tables']}
+pages=bi/'BPO.Report/definition/pages'
+order=json.loads(read(pages/'pages.json'))['pageOrder']
+check(len(order)==3,'pages')
+for p in order:
+    visuals=list((pages/p).glob('visuals/*/visual.json'))
+    check(len(visuals)==3,p)
+    for v in visuals:
+        for role in json.loads(read(v))['visual']['query']['queryState'].values():
+            for item in role['projections']:
+                field=item['field']
+                if 'Aggregation' in field: field=field['Aggregation']['Expression']
+                col=field['Column']
+                check(col['Property'] in fields[col['Expression']['SourceRef']['Entity']],v)
+print('PASS: links, SQL snapshot, notebook charts, PDF pages, slide notes, workbook formulas and scenarios, Power BI field references.')

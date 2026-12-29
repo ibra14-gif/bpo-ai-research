@@ -1,0 +1,10 @@
+case_id,company_name,reference_year,country,previous_bpo_provider,replacement_type,confirmation_status,adoption_stage,source_id,source_url
+C01,Commonwealth Bank,2025,Australia,,Pembatalan pengurangan posisi,unconfirmed,,S43,https://www.abc.net.au/news/2025-08-21/cba-backtracks-on-ai-job-cuts-as-chatbot-lifts-call-volumes/105679492
+C02,Klarna,2025,Global,,Penguatan layanan manusia,unconfirmed,Internal,S44,https://fortune.com/2025/05/09/klarna-ai-humans-return-on-investment/
+C03,McDonald’s,2024,AS,,Pilot dihentikan,unconfirmed,,S45,https://www.cbsnews.com/news/mcdonalds-ends-ai-drive-thru-ordering/
+C04,MoneyLion,2024,AS,TaskUs,Bantuan agen,unconfirmed,Produksi klien,S32,https://www.taskus.com/insights/moneylion-teammates-leverage-assist-ai-boost-customer-support-kpis/
+C05,Klien energi anonim,2025,Global,Concentrix,Pilot bantuan agen,unconfirmed,Pilot,S26,https://www.concentrix.com/about/news/concentrix-launches-ix-hero-agentic-ai-apps/
+C06,Zalando,2025,Eropa,TP,Bantuan agen,unconfirmed,,S48,https://www.tp.com/media/tywjz5zr/zalando-case-study-innovative-multilingual-buyer-support.pdf#page=7
+C07,Infomedia Nusantara,2024,Indonesia,,Otomasi sebagian,unconfirmed,Produksi klien,S17,https://www.telkom.co.id/sites/berita/id_ID/news/catat-pertumbuhan-laba-bersih-30%2C-infomedia-kembangkan-teknologi-3a-untuk-pertumbuhan-berkelanjutan-2391
+C08,Transcosmos Indonesia,2026,Indonesia,,Peluncuran,unconfirmed,Peluncuran,S34,https://trans-cosmos.co.id/en/news-room/transcosmos-indonesia-launches-generative-ai-chatbot-setting-a-new-standard-for-ai-powered-customer-experience
+C09,TSB,2018,Inggris,,Pembanding tanpa AI,unconfirmed,,S46,https://www.fca.org.uk/news/press-releases/tsb-fined-48m-operational-resilience-failings

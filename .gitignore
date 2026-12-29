@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+**/.pbi/
+~$*
+*.tmp
+.env
+.env.*
+05_Primary_Research/Interview_Results/
+02_Secondary_Research/Industry_Reports/*.pdf
+02_Secondary_Research/Muse_Research/*BPO_Industry_Research.md
+02_Secondary_Research/Muse_Research/*Client_Satisfaction_Research.md
+02_Secondary_Research/Muse_Research/*AI_Disruption_Research.md

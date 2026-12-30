@@ -1,0 +1,6 @@
+To check the numbers, filter the data by company_id = TASK. The source_url and workforce_url columns link to the original filings for revenue and headcount.
+
+https://github.com/ibra14-gif/bpo-ai-research/blob/main/03_Data/Clean/financial_panel.csv
+
+The full study and analysis are available in my portfolio.
+https://bpo-ai-research.vercel.app/

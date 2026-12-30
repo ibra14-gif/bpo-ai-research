@@ -1,0 +1,30 @@
+TaskUs revenue per employee rose 7.15% in 2025.
+
+It was also 10.80% lower than in 2020.
+
+The difference is the year you start with.
+
+For an independent project as an Information Systems student, I compared five outsourcing providers using SQL and Python. TaskUs caught my attention when I plotted all six years of data.
+
+I divided annual revenue by the approximate number of employees at year-end. Here’s what that worked out to per employee.
+
+2020 — $20,256
+2024 — $16,864
+2025 — $18,069
+
+In 2025, revenue grew faster than headcount. Over the full five years, headcount grew faster than revenue.
+
+Does that mean employees became less productive?
+
+Imagine two people on the payroll on December 31. One started in January. The other joined in December. Each counts as one employee, even though they worked very different hours that year.
+
+That’s why I’d hesitate to use this ratio alone to judge a team’s performance or the impact of AI.
+
+For a customer service team, I’d start with a different question. How many paid hours does it take to resolve 1,000 customer issues, including time spent on repeat calls?
+
+To compare providers, choose “Revenue per employee growth” under Performance and change the fiscal year.
+https://bpo-ai-research.vercel.app/dashboard#performance
+
+What would you measure to make sure a faster team is actually solving more problems?
+
+#DataAnalytics #BPO #BusinessIntelligence

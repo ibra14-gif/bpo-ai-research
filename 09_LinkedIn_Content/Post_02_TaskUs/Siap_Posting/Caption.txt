@@ -1,0 +1,30 @@
+Pendapatan per karyawan TaskUs naik 7,15% pada 2025 dibanding tahun sebelumnya.
+
+Kalau dibandingkan dengan 2020, angkanya justru turun 10,80%.
+
+Yang berubah hanya tahun pembandingnya.
+
+Sebagai mahasiswa Sistem Informasi, saya menggunakan SQL dan Python untuk membandingkan lima perusahaan alih daya dalam riset mandiri. Saat membuat grafik untuk enam tahun sekaligus, saya tertarik dengan pola yang muncul di TaskUs.
+
+Saya membagi pendapatan tahunan perusahaan dengan perkiraan jumlah karyawan pada akhir tahun. Berikut hasilnya per karyawan.
+
+2020 — USD 20.256
+2024 — USD 16.864
+2025 — USD 18.069
+
+Selama 2025, pendapatan tumbuh lebih cepat daripada jumlah karyawan. Kalau dihitung sejak 2020, jumlah karyawan yang tumbuh lebih cepat.
+
+Apakah itu berarti karyawan jadi kurang produktif?
+
+Bayangkan dua orang yang tercatat sebagai karyawan pada 31 Desember. Yang satu mulai bekerja sejak Januari, yang lain baru bergabung pada Desember. Keduanya sama-sama dihitung satu orang, padahal jam kerja mereka sepanjang tahun itu jauh berbeda.
+
+Karena itu, rasio ini saja belum cukup untuk menilai kinerja tim atau dampak AI.
+
+Untuk tim layanan pelanggan, saya ingin tahu berapa jam kerja berbayar yang dibutuhkan untuk menyelesaikan 1.000 masalah pelanggan, termasuk waktu untuk menangani panggilan berulang.
+
+Di bagian Performance, pilih “Revenue per employee growth” lalu ubah tahun fiskal untuk membandingkan perusahaan.
+https://bpo-ai-research.vercel.app/dashboard#performance
+
+Kalau tim layanan pelanggan bekerja lebih cepat, apa yang akan Anda ukur untuk memastikan lebih banyak masalah benar-benar selesai?
+
+#DataAnalytics #BPO #BusinessIntelligence

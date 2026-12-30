@@ -1,6 +1,0 @@
-Untuk mengecek angkanya, pilih baris dengan company_id = TASK. Kolom source_url dan workforce_url memuat tautan ke laporan sumber pendapatan dan jumlah karyawan.
-
-https://github.com/ibra14-gif/bpo-ai-research/blob/main/03_Data/Clean/financial_panel.csv
-
-Laporan lengkap dan analisisnya tersedia di portofolio saya.
-https://bpo-ai-research.vercel.app/

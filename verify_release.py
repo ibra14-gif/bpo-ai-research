@@ -72,21 +72,36 @@ for p in order:
                 if 'Aggregation' in field: field=field['Aggregation']['Expression']
                 col=field['Column']
                 check(col['Property'] in fields[col['Expression']['SourceRef']['Entity']],v)
-release=Path('09_LinkedIn_Content/Ready_EN')
+posts=Path('09_LinkedIn_Content')
+release=posts/'Post_01_AI_Savings'/'Ready_EN'
 carousel=(release/'Who_captures_the_value_of_AI.pdf').read_bytes()
 check(len(re.findall(rb'/Type\s*/Page\b',carousel))==8,'LinkedIn page count')
 caption=read(release/'Caption.txt')
-source=read('09_LinkedIn_Content/Carousel_EN.html')
+source=read(release.parent/'Source/Carousel_EN.html')
 v={k:float(x) for k,x in values.items() if k in {'C8','D8','C9','D9','C12','D12','D13','E13'}}
 check(v['C9']-v['D9']==200 and v['C8']-v['D8']==60,'monthly savings')
 check(v['D13']-v['E13']==95,'acceptance difference')
 check(f"{100*(1-v['D12']/v['C12']):.1f}%" in source,'contribution decline')
 check(all(f'IDR {n} million' in caption for n in (200,60,150,10,95)), 'caption')
-indo=release.parent/'Siap_Posting'
+indo=release.parent/'Ready_ID'
 pdf_id=(indo/'Siapa_yang_Menikmati_Penghematan_AI.pdf').read_bytes()
 check(len(re.findall(rb'/Type\s*/Page\b',pdf_id))==8,'Indonesian page count')
 caption_id=read(indo/'Caption.txt')
 check(all(f'Rp{n} juta' in caption_id for n in (200,60,150,10,95)), 'Indonesian caption')
-check(f"{100*(1-v['D12']/v['C12']):.1f}%".replace('.',',') in read(release.parent/'Carousel.html'),'Indonesian contribution decline')
+check(f"{100*(1-v['D12']/v['C12']):.1f}%".replace('.',',') in read(release.parent/'Source/Carousel_ID.html'),'Indonesian contribution decline')
 check(re.findall(r'https://\S+',caption)==re.findall(r'https://\S+',caption_id),'caption URLs')
+for link in re.findall(r'\]\(([^)]+)\)',read(posts/'Posts.md')):
+    check((posts/link).exists(),link)
+for post in posts.glob('Post_*'):
+    for html in (post/'Source').glob('*.html'):
+        for image in re.findall(r'<img src="([^"]+)"', read(html)):
+            check((html.parent/image).is_file(),image)
+    for folder in post.glob('Ready_*'):
+        check(len(list(folder.glob('*.pdf')))==1,folder)
+        check(read(folder/'Caption.txt').strip(),folder)
+for lang in ('EN','ID'):
+    folder=posts/'Post_02_TaskUs'/('Ready_'+lang)
+    check(len(re.findall(rb'/Type\s*/Page\b',next(folder.glob('*.pdf')).read_bytes()))==6,folder)
+    text=read(folder/'Caption.txt').replace(',','.')
+    check('7.15%' in text and '10.80%' in text,folder)
 print('PASS: links, SQL snapshot, notebook charts, PDF pages, slide notes, workbook formulas and scenarios, Power BI field references and LinkedIn figures.')

@@ -16,10 +16,10 @@ files = {
     '08_Presentation/Executive_Deck.pptx': 'slides.pptx',
     '04_Analysis/Excel/Contract_Model.xlsx': 'contract-model.xlsx',
     '04_Analysis/SQL/results/company_trends.csv': 'company-trends.csv',
-    '09_LinkedIn_Content/Ready_EN/Who_captures_the_value_of_AI.pdf': 'carousel.pdf',
-    '09_LinkedIn_Content/Siap_Posting/Siapa_yang_Menikmati_Penghematan_AI.pdf': 'carousel-id.pdf',
+    '09_LinkedIn_Content/Post_01_AI_Savings/Ready_EN/Who_captures_the_value_of_AI.pdf': 'carousel.pdf',
+    '09_LinkedIn_Content/Post_01_AI_Savings/Ready_ID/Siapa_yang_Menikmati_Penghematan_AI.pdf': 'carousel-id.pdf',
     '09_LinkedIn_Content/Post_02_TaskUs/Ready_EN/TaskUs_Revenue_per_Employee.pdf': 'taskus.pdf',
-    '09_LinkedIn_Content/Post_02_TaskUs/Siap_Posting/TaskUs_Pendapatan_per_Karyawan.pdf': 'taskus-id.pdf',
+    '09_LinkedIn_Content/Post_02_TaskUs/Ready_ID/TaskUs_Pendapatan_per_Karyawan.pdf': 'taskus-id.pdf',
 }
 repo = 'https://github.com/ibra14-gif/bpo-ai-research/blob/main/'
 out.mkdir(parents=True, exist_ok=True)

@@ -1,5 +1,0 @@
-Laporan lengkap, dashboard interaktif, serta carousel bahasa Indonesia dan Inggris tersedia di portofolio saya.
-https://bpo-ai-research.vercel.app/
-
-Data, kueri SQL, analisis Python, dan model Excel bisa dilihat di GitHub.
-https://github.com/ibra14-gif/bpo-ai-research

@@ -5,9 +5,9 @@ Business process outsourcing in Indonesia and five global providers · FY2020–
 
 [Live portfolio](https://bpo-ai-research.vercel.app/) · [Interactive dashboard](https://bpo-ai-research.vercel.app/dashboard) · [Try the pricing simulator](https://bpo-ai-research.vercel.app/dashboard#simulator)
 
-[Executive brief](07_Final_Report/Executive_Summary.pdf) · [Full report](07_Final_Report/Research_Report.pdf) · [Eight-page overview](09_LinkedIn_Content/Ready_EN/Who_captures_the_value_of_AI.pdf) · [Versi Indonesia](09_LinkedIn_Content/Siap_Posting/Siapa_yang_Menikmati_Penghematan_AI.pdf) · [Executive slides](08_Presentation/Executive_Deck.pptx)
+[Executive brief](07_Final_Report/Executive_Summary.pdf) · [Full report](07_Final_Report/Research_Report.pdf) · [Eight-page overview](09_LinkedIn_Content/Post_01_AI_Savings/Ready_EN/Who_captures_the_value_of_AI.pdf) · [Versi Indonesia](09_LinkedIn_Content/Post_01_AI_Savings/Ready_ID/Siapa_yang_Menikmati_Penghematan_AI.pdf) · [Executive slides](08_Presentation/Executive_Deck.pptx)
 
-TaskUs · Revenue per employee, 2020–2025 · [English PDF](09_LinkedIn_Content/Post_02_TaskUs/Ready_EN/TaskUs_Revenue_per_Employee.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_02_TaskUs/Siap_Posting/TaskUs_Pendapatan_per_Karyawan.pdf)
+TaskUs · Revenue per employee, 2020–2025 · [English PDF](09_LinkedIn_Content/Post_02_TaskUs/Ready_EN/TaskUs_Revenue_per_Employee.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_02_TaskUs/Ready_ID/TaskUs_Pendapatan_per_Karyawan.pdf)
 
 ## The pricing question
 

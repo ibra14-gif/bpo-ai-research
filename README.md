@@ -35,7 +35,7 @@ The [company comparison](04_Analysis/SQL/results/company_trends.csv) covers Tele
 | Visualization | [Dashboard and Power BI guide](06_Visualization/README.md) · [Open the dashboard](https://bpo-ai-research.vercel.app/dashboard) |
 | Publication | [Report in Markdown](07_Final_Report/Research_Report.md) · [Release checks](QA.md) |
 
-This study uses public secondary sources and selected disclosures through 2026. No practitioner interviews were conducted. AI tools assisted with research organization, coding, drafting and cover art. The source checks verify attribution and internal consistency. They cannot validate suppliers’ underlying operational records.
+This study uses public secondary sources and selected disclosures through 2026. No practitioner interviews were conducted. The source checks verify attribution and internal consistency. They cannot validate suppliers’ underlying operational records.
 
 ## Reproduce locally
 

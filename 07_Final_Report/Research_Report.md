@@ -426,8 +426,8 @@ The financial panel identifies the source and page for each amount and a separat
 
 [Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/indonesia-business-process-outsourcing-services-market) provides the Indonesia series. [ISG](https://isg-one.com/docs/default-source/default-document-library/state-of-bpo-report-2026.pdf) and [Deloitte](https://www.deloitte.com/content/dam/assets-shared/docs/services/consulting/2025/global-outsourcing-survey-2024.pdf) describe buyer experience. [Concentrix](https://www.concentrix.com/about/news/concentrix-launches-ix-hero-agentic-ai-apps/) reports the agent pilot. [Telkom Indonesia](https://www.telkom.co.id/sites/berita/id_ID/news/catat-pertumbuhan-laba-bersih-30%2C-infomedia-kembangkan-teknologi-3a-untuk-pertumbuhan-berkelanjutan-2391) reports the local results. [Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-survey-finds-21-percent-of-service-and-support-leaders-have-reduced-human-agent-headcount-because-of-ai) reports staffing decisions. [ABC News](https://www.abc.net.au/news/2025-08-21/cba-backtracks-on-ai-job-cuts-as-chatbot-lifts-call-volumes/105679492) documents the bank reversal.
 
-### Reproduction and disclosure
+### Reproduction and checks
 
-The evidence matrix contains 80 claims with 27 directly cited source IDs. Multiple claims can share a study. The local checks reconcile data and calculations. They do not audit a vendor’s underlying records. AI tools assisted with research organization, coding and drafting. The cover is an AI-generated illustration.
+The evidence matrix contains 80 claims with 27 directly cited source IDs. Multiple claims can share a study. The local checks reconcile data and calculations. They do not audit a vendor’s underlying records.
 
 > Ibrahim · Independent research · Information Systems, Universitas Pembangunan Nasional “Veteran” Yogyakarta · 29 December 2026.

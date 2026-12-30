@@ -1,23 +1,26 @@
-Siapa yang menikmati penghematan AI dalam alih daya?
+Ketika AI mengambil alih sebagian pekerjaan, siapa yang paling banyak berhemat?
 
-Dalam simulasi contact center yang saya buat, klien menghemat Rp200 juta per bulan ketika AI menangani 20% kasus. Setelah membayar biaya AI, penyedia layanan hanya menghemat Rp60 juta.
+Sebagai mahasiswa Sistem Informasi, saya penasaran apakah cara klien membayar layanan ikut menentukan siapa yang paling diuntungkan. Dalam riset mandiri ini, saya mengujinya lewat simulasi Excel dengan asumsi tarif dan volume hipotetis.
 
-Kenapa selisihnya begitu besar?
+Misalnya, sebuah toko online menyewa perusahaan lain untuk menangani pertanyaan pelanggan. Toko itu adalah klien, dan perusahaan yang menjawab pertanyaan adalah penyedia layanan. Praktik ini disebut alih daya proses bisnis atau business process outsourcing (BPO).
 
-Klien membayar sesuai kapasitas kerja yang dipesan. Saat kebutuhan tenaga kerja berkurang, tagihan klien turun lebih cepat daripada biaya penyedia. Akibatnya, sisa pendapatan penyedia setelah biaya layanan turun dari Rp150 juta menjadi Rp10 juta per bulan.
+Dalam simulasi saya, sebuah contact center menangani 100.000 kasus per bulan. Awalnya, klien membayar kapasitas kerja yang setara dengan 100 karyawan penuh waktu.
+
+Saat AI menangani 20% kasus, klien hanya membutuhkan kapasitas setara 80 karyawan penuh waktu. Tagihannya turun Rp200 juta per bulan.
+
+Penyedia layanan juga menghemat biaya tenaga kerja. Namun, setelah memperhitungkan biaya AI, total biayanya hanya turun Rp60 juta per bulan. Akibatnya, pendapatan yang tersisa setelah biaya layanan turun dari Rp150 juta menjadi Rp10 juta per bulan.
+
+Mengapa klien lebih banyak berhemat? Dalam kontrak ini, klien membayar sesuai kapasitas tenaga kerja yang dibutuhkan, sementara penyedia menanggung biaya AI.
 
 Bagaimana jika klien membayar per kasus yang selesai?
 
-Misalnya, jumlah kasus yang diakui klien sebagai selesai turun dari 95.000 menjadi 85.000 per bulan. Dengan tarif Rp9.500 per kasus, penyedia kehilangan Rp95 juta per bulan. Itu sebabnya kedua pihak perlu sepakat sejak awal tentang cara menghitung keluhan berulang.
+Misalnya, dari 100.000 kasus, klien menyetujui pembayaran untuk 85.000 kasus yang selesai. Sebelumnya, klien menyetujui 95.000 kasus. Dengan tarif Rp9.500 per kasus, selisih pendapatan penyedia mencapai Rp95 juta per bulan.
 
-Dalam riset mandiri tentang business process outsourcing (BPO) ini, saya menggunakan SQL dan Python untuk membandingkan kinerja keuangan lima penyedia global pada 2020–2025. Angka dalam carousel berasal dari simulasi terpisah di Excel dengan asumsi tarif dan volume hipotetis.
+Saya juga menggunakan SQL dan Python untuk membandingkan kinerja keuangan lima penyedia BPO global pada 2020–2025. Angka dalam contoh di atas berasal dari simulasi Excel yang terpisah.
 
 Coba geser nilai “Acceptance” dari 95% ke 85% di simulator ini.
 https://bpo-ai-research.vercel.app/dashboard#simulator
 
-Data dan kode analisis tersedia di GitHub.
-https://github.com/ibra14-gif/bpo-ai-research
-
-Kalau pelanggan menelepon lagi besok soal masalah yang sama, menurut Anda, apakah tiket yang ditutup hari ini tetap layak ditagihkan?
+Kalau pelanggan menelepon lagi besok karena masalah yang sama, apakah tiket yang ditutup hari ini tetap layak ditagihkan?
 
 #BusinessStrategy #BPO #ArtificialIntelligence

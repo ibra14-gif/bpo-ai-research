@@ -1,0 +1,5 @@
+The full study, interactive dashboard and both the English and Indonesian carousels are available in my portfolio.
+https://bpo-ai-research.vercel.app/
+
+You can explore the data, SQL queries, Python analysis and Excel model on GitHub.
+https://github.com/ibra14-gif/bpo-ai-research

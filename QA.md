@@ -1,4 +1,4 @@
-﻿# Release review · 29 December 2026
+# Release review · 29 December 2026
 
 ## Scope
 
@@ -14,6 +14,8 @@ The secondary study covers five global groups and selected Indonesian disclosure
 | [Portfolio](index.html) and [post drafts](09_LinkedIn_Content/Posts.md) | Checked local entry points and separated scenario amounts from reported financial data. | No GitHub push, website deployment or LinkedIn posting. |
 
 ## Reproduction and sharing
+
+The English [LinkedIn carousel](09_LinkedIn_Content/Ready_EN/Who_captures_the_value_of_AI_v2.pdf) and [caption](09_LinkedIn_Content/Ready_EN/Caption.txt) use the illustrative workbook. The 93.3% change measures monthly contract contribution in one scenario. The HTML dashboard reproduces the Pilot and Rework values at 95% and 85% acceptance. The eight PDF pages were reviewed at phone width. The English package and Indonesian draft are separate.
 
 Run the commands in [README](README.md) in sequence. The final check tests this specific snapshot. Review the expected figures when extending the period. Files in the interview results folder, source report PDFs and the three imported research texts stay local by default. Early research notes may link to these local copies. The final report names the original publishers and links to the public sources.
 

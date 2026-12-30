@@ -1,0 +1,15 @@
+Who captures the value of AI in outsourcing?
+
+In a contact center simulation I built, automating 20% of cases cuts the client’s monthly bill by IDR 200 million. The provider saves just IDR 60 million after paying for AI.
+
+The client pays for staffing capacity. As demand for staff falls, the invoice shrinks faster than the cost of delivering the service. That leaves the provider with IDR 10 million a month after delivery costs, down from IDR 150 million.
+
+What if the client paid for each resolved case instead?
+
+At IDR 9,500 per resolution, the provider earns IDR 95 million less each month if the client accepts 85,000 cases as resolved instead of 95,000. That gives both sides a reason to agree on how to count repeat contacts.
+
+If a customer calls back tomorrow about the same issue, should yesterday’s ticket still count as a paid resolution?
+
+I explored this question in an independent study of business process outsourcing. I used SQL and Python to analyze five global providers’ FY2020–25 financial results. The carousel uses a separate Excel simulation with hypothetical prices and volumes.
+
+#BusinessStrategy #BPO #ArtificialIntelligence

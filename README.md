@@ -1,20 +1,17 @@
-﻿# The Future of BPO in the Age of AI
+# Who captures the value of AI in outsourcing?
 
-### Business Model Sustainability, Financial Performance, and Strategic Transformation
+**Ibrahim · Independent Research**  
+Contact center economics in Indonesia and five global providers, FY2020–25
 
-![Status](https://img.shields.io/badge/Status-Secondary%20study%20complete-14665d)
-![Research](https://img.shields.io/badge/Research-Independent-blue)
+[Eight-page analysis](09_LinkedIn_Content/Ready_EN/Who_captures_the_value_of_AI_v2.pdf) · [LinkedIn caption](09_LinkedIn_Content/Ready_EN/Caption.txt) · [Contract simulator](06_Visualization/Dashboard.html)
 
-## Project Overview
+![Glass headset refracting two beams of light](07_Final_Report/headset.png)
 
-This independent research project explores how Artificial
-Intelligence is reshaping the Business Process Outsourcing
-(BPO) industry, with a particular focus on Indonesia.
+## The contract question
 
-The research examines the relationship between AI adoption,
-operational efficiency, financial performance, client
-satisfaction, and the sustainability of labor-based
-business models.
+In a hypothetical contact center, automating 20% of cases saves the client IDR 200 million a month. After technology costs, the provider saves IDR 60 million. Monthly contribution falls from IDR 150 million to IDR 10 million. How would a fee per accepted case change that result?
+
+The study compares three billing methods at the same workload. A separate review of five providers’ financial results puts the scenario in context.
 
 ## Results and downloads
 
@@ -124,6 +121,7 @@ enables clients to automate previously outsourced processes?
 - [x] [Research report](07_Final_Report/Research_Report.pdf)
 - [x] [Executive presentation](08_Presentation/Executive_Deck.pptx)
 - [x] [Five LinkedIn drafts](09_LinkedIn_Content/Posts.md)
+- [x] Indonesian LinkedIn post with [caption](09_LinkedIn_Content/Siap_Posting/Caption.txt) and [seven-page carousel](09_LinkedIn_Content/Siap_Posting/AI_dan_Biaya_Contact_Center.pdf)
 
 ## Reproduce locally
 

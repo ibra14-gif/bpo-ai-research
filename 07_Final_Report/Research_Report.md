@@ -1,6 +1,6 @@
-﻿# The future of BPO in the age of AI
+# The future of BPO in the age of AI
 
-What happens to a contact center contract when automation reduces billable work?
+Who captures the value of AI in outsourcing?
 
 Ibrahim
 
@@ -18,7 +18,7 @@ An Indonesian contact center should first calculate what a customer would pay fo
 
 ### Why this matters
 
-At a fixed fee per full-time equivalent (FTE), the provider can lose revenue faster than it saves on payroll. In our illustrative month, automation removes 20 of 100 billable FTEs. Revenue falls by IDR 200 million. Payroll falls by IDR 140 million, but the technology adds IDR 80 million. Monthly contribution falls from IDR 150 million to IDR 10 million.
+At a fixed fee per full-time equivalent (FTE), the provider can lose revenue faster than it saves on payroll. In this illustrative month, automation removes 20 of 100 billable FTEs. Revenue falls by IDR 200 million. Payroll falls by IDR 140 million, but the technology adds IDR 80 million. Monthly contribution falls 93.3%, from IDR 150 million to IDR 10 million.
 
 | Contract at 20% automation | Revenue | Cost | Contribution |
 |---|---:|---:|---:|
@@ -139,7 +139,7 @@ The final row isolates the size of one expense. It leaves all other accounting i
 
 For 25 annual comparisons, the Pearson correlation between revenue growth and the change in operating margin is −0.106. Excluding years flagged for acquisitions or impairment gives −0.402 across 18 comparisons. Excluding only TaskUs from the full sample gives +0.316 across 20 comparisons.
 
-TaskUs recorded a 17.66 percentage point margin decline in 2021 followed by a 15.87 point recovery in 2022. Its influence on the pooled comparison makes the direction of the correlation sensitive to sample choice. Repeated observations also share company characteristics. We use the correlations to identify years for review and draw no inference about AI.
+TaskUs recorded a 17.66 percentage point margin decline in 2021 followed by a 15.87 point recovery in 2022. Its influence on the pooled comparison makes the direction of the correlation sensitive to sample choice. Repeated observations also share company characteristics. I use the correlations to identify years for review and draw no inference about AI.
 
 > Sources · Concentrix and TTEC FY2025 filings, S20 and S22. The Python notebook ranks annual margin changes and repeats the calculation after excluding each firm.
 

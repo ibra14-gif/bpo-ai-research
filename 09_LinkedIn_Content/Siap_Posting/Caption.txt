@@ -1,0 +1,24 @@
+Kalau AI bisa menangani 20% kasus di contact center, siapa yang paling diuntungkan?
+
+Dalam simulasi saya, klien menghemat Rp200 juta per bulan. Biaya penyedia layanan hanya turun Rp60 juta.
+
+Akibatnya, pendapatan kontrak yang tersisa setelah biaya operasional turun dari Rp150 juta menjadi Rp10 juta per bulan.
+
+Kenapa bisa begitu?
+
+Dalam contoh ini, klien membayar sesuai kapasitas kerja yang dipesan. Setelah otomatisasi, kebutuhan turun dari setara 100 pekerja penuh waktu menjadi 80. Tagihan ikut turun, sementara penyedia harus membayar platform dan pemakaian AI.
+
+Saya mencoba alternatif di Excel. Bagaimana kalau klien membayar Rp9.500 untuk setiap kasus yang mereka akui sudah selesai?
+
+Dengan 100.000 kasus per bulan dan biaya yang sama, hasilnya bergantung pada berapa banyak kasus yang disetujui klien untuk ditagihkan.
+
+• 95.000 kasus disetujui → tersisa Rp112,5 juta.
+• 85.000 kasus disetujui → tersisa Rp17,5 juta.
+
+Selisihnya Rp95 juta, bahkan sebelum menghitung biaya menangani keluhan ulang.
+
+Ini bagian dari proyek mandiri saya sebagai mahasiswa Sistem Informasi. Saya menggunakan SQL dan Python untuk menganalisis laporan keuangan lima perusahaan BPO global pada 2020–2025. Untuk simulasi Excel di atas, saya memakai tarif dan volume hipotetis.
+
+Kalau pelanggan menelepon lagi besok untuk masalah yang sama, menurut Anda, apakah tiket yang ditutup hari ini tetap layak dibayar?
+
+#BusinessAnalysis #DataAnalytics #BPO #ArtificialIntelligence

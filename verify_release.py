@@ -1,4 +1,4 @@
-﻿"""Offline checks for the published snapshot. Run from the project root."""
+"""Offline checks for the published snapshot. Run from the project root."""
 from pathlib import Path
 import json, re, csv, zipfile
 import xml.etree.ElementTree as ET
@@ -72,4 +72,14 @@ for p in order:
                 if 'Aggregation' in field: field=field['Aggregation']['Expression']
                 col=field['Column']
                 check(col['Property'] in fields[col['Expression']['SourceRef']['Entity']],v)
-print('PASS: links, SQL snapshot, notebook charts, PDF pages, slide notes, workbook formulas and scenarios, Power BI field references.')
+release=Path('09_LinkedIn_Content/Ready_EN')
+carousel=(release/'Who_captures_the_value_of_AI_v2.pdf').read_bytes()
+check(len(re.findall(rb'/Type\s*/Page\b',carousel))==8,'LinkedIn page count')
+caption=read(release/'Caption.txt')
+source=read('09_LinkedIn_Content/Carousel_EN.html')
+v={k:float(x) for k,x in values.items() if k in {'C8','D8','C9','D9','C12','D12','D13','E13'}}
+check(v['C9']-v['D9']==200 and v['C8']-v['D8']==60,'monthly savings')
+check(v['D13']-v['E13']==95,'acceptance difference')
+check(f"{100*(1-v['D12']/v['C12']):.1f}%" in source,'contribution decline')
+check(all(f'IDR {n} million' in caption for n in (200,60,150,10,95)), 'caption')
+print('PASS: links, SQL snapshot, notebook charts, PDF pages, slide notes, workbook formulas and scenarios, Power BI field references and LinkedIn figures.')

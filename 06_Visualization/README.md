@@ -1,6 +1,6 @@
 ﻿# Dashboard BPO
 
-Buka [Dashboard.html](Dashboard.html) langsung di browser. Data tertanam sehingga filter dan simulasi bisa digunakan tanpa server.
+Buka [dashboard interaktif](https://bpo-ai-research.vercel.app/dashboard) atau [simulator kontrak](https://bpo-ai-research.vercel.app/dashboard#simulator). Untuk penggunaan offline, unduh [Dashboard.html](Dashboard.html) lalu buka di browser.
 
 1. Performance membandingkan pertumbuhan dan margin menurut tahun fiskal. N/A menunjukkan nilai yang tidak bisa dihitung.
 2. AI evidence menyaring 17 kegiatan menurut pasar. Tautan pada nama kegiatan menuju publikasi asal.

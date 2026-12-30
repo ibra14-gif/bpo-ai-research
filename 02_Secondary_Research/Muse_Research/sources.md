@@ -1,9 +1,5 @@
-﻿# Laporan awal Muse.ai
+# Research provenance
 
-28 Desember 2026. Ketiga halaman berbagi dapat dibuka. Unduhan isi laporan mengarah kembali ke halaman pembuka, sehingga arsip PDF belum tersedia. Gunakan tautan ini untuk penelusuran dan kutip sumber asli dalam analisis.
+Three preliminary Muse.ai reports covered industry size, client satisfaction and AI adoption. Their sharing links and working copies stay out of this edition. The [discovery index](Indeks_Tautan.md) lists candidate publications. Some sources inform multiple observations.
 
-- [Riset BPO dan Telesystem](https://muse.ai/s/riset-bpo-dan-telesystem-xjxf6xbxnx0sxbln1/cGCB_CwxDkpheZ9pd_CrssnfOQTxSlEhv3-o52WmNzQ)
-- [Kepuasan Klien dan Efektivitas BPO](https://muse.ai/s/kepuasan-klien-dan-efektivitas-bpo-x0l6xbxo0xk0wxwj/YPGBQ9Lu4sUQrAvxg82MrM_4fKXRN6pozD2UmG4Bnpo)
-- [Disrupsi AI dan Masa Depan BPO](https://muse.ai/s/disrupsi-ai-dan-masa-depan-bpo-axs6xbxo15xtcxhy/wwzD2xhkMfOhdZlSNB96anqRDs0kp3gddNpvuaZi5zM)
-
-Tautan berbagi memberi akses ke materi riset. Tinjau izin sebelum memublikasikannya.
+Use the [verification report](../Source_Verification_Report.md), [evidence matrix](../../03_Data/Evidence_Matrix/BPO_Research_Evidence_Matrix.xlsx) and [publisher register](../../03_Data/Clean/sources.csv) to trace the claims used in this study. Financial disclosures have separate source URLs in the [company panel](../../03_Data/Clean/financial_panel.csv).

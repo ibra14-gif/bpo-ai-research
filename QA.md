@@ -2,7 +2,7 @@
 
 ## Scope
 
-The secondary study covers five global groups and selected Indonesian disclosures. The project contains the planned Day 10–21 analytical and editorial materials. No practitioner supplied primary data. No external messages, uploads or publication were part of this local release.
+The secondary study covers five global groups and selected Indonesian disclosures. No practitioner supplied primary data.
 
 | Deliverable | Review performed | Remaining boundary |
 |---|---|---|
@@ -11,12 +11,14 @@ The secondary study covers five global groups and selected Indonesian disclosure
 | [Dashboard](06_Visualization/README.md) | Browser checks covered the 2020 growth gap, three Indonesian activities and 85% acceptance. Power BI field references and 17 definition files checked separately. | Power BI Desktop was unavailable. Verify rendering and refresh in Desktop before distributing the PBIP as a tested product. |
 | [Report](07_Final_Report/Research_Report.pdf) and [brief](07_Final_Report/Executive_Summary.pdf) | Reviewed the rendered 17-page report and extracted the executive page as a one-page brief. | Verification records document the sources used. No independent audit of corporate claims or full live URL recheck. |
 | [Slides](08_Presentation/Executive_Deck.pptx) | Reviewed a browser layout preview, 11 slides, source notes and package XML. | Local PowerPoint rendering remains untested. |
-| [Portfolio](index.html) and [post drafts](09_LinkedIn_Content/Posts.md) | Checked local entry points and separated scenario amounts from reported financial data. | No GitHub push, website deployment or LinkedIn posting. |
+| [Portfolio](https://bpo-ai-research.vercel.app/) and [post drafts](09_LinkedIn_Content/Posts.md) | The static Vercel deployment uses only files selected by the site builder. | GitHub pushes do not trigger deployments. LinkedIn drafts remain unpublished. |
 
 ## Reproduction and sharing
 
+To update the existing Vercel project, run `python build_site.py` and review `dist/bpo-ai-research`. From the root, run `vercel deploy --cwd dist/bpo-ai-research --prod` with the Vercel CLI linked to the correct account and project. Use the generated directory as the deployment source. Keep working files and private notes outside it.
+
 The English [LinkedIn carousel](09_LinkedIn_Content/Ready_EN/Who_captures_the_value_of_AI_v2.pdf) and [caption](09_LinkedIn_Content/Ready_EN/Caption.txt) use the illustrative workbook. The 93.3% change measures monthly contract contribution in one scenario. The HTML dashboard reproduces the Pilot and Rework values at 95% and 85% acceptance. The eight PDF pages were reviewed at phone width. The English package and Indonesian draft are separate.
 
-Run the commands in [README](README.md) in sequence. The final check tests this specific snapshot. Review the expected figures when extending the period. Files in the interview results folder, source report PDFs and the three imported research texts stay local by default. Early research notes may link to these local copies. The final report names the original publishers and links to the public sources.
+Run the commands in [README](README.md) in sequence. The release check tests this specific snapshot. Review the expected figures when extending the period. Files in the interview results folder, source report PDFs and the three imported research texts stay local by default. Research notes link to the original publishers. The final report names the original publishers and links to the public sources.
 
 Review the model assumptions before using them for a real contract. No company supplied the illustrative prices, service volumes or technology costs. The [interview protocol](05_Primary_Research/Interview_Guide/Guide.md) covers consent and evidence collection for a future update.

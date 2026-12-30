@@ -11,3 +11,6 @@ __pycache__/
 02_Secondary_Research/Muse_Research/*Client_Satisfaction_Research.md
 02_Secondary_Research/Muse_Research/*AI_Disruption_Research.md
 09_LinkedIn_Content/Ready_EN/Who_captures_the_value_of_AI.pdf
+.vercel/
+dist/
+02_Secondary_Research/Muse_Research/sources.private.md

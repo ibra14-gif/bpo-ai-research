@@ -4,7 +4,7 @@
 
 ## Apa yang dapat disimpulkan?
 
-**Pencapaian SLA belum menjamin masalah operasional selesai.** Dalam [survei ISG, hlm. 11](Industry_Reports/ISG_Global_State_of_BPO_2026.pdf#page=11), 52% dari 250 pengambil keputusan menyetujui bahwa penyedia memenuhi SLA tetapi masalah tetap terjadi. Angka ini tidak mengukur ketidakpuasan. Saat meninjau kontrak, mintalah data kontak ulang, penyelesaian pada kontak pertama dan eskalasi selain waktu penanganan.
+**Pencapaian SLA belum menjamin masalah operasional selesai.** Dalam [survei ISG, hlm. 11](https://isg-one.com/docs/default-source/default-document-library/state-of-bpo-report-2026.pdf#page=11), 52% dari 250 pengambil keputusan menyetujui bahwa penyedia memenuhi SLA tetapi masalah tetap terjadi. Angka ini tidak mengukur ketidakpuasan. Saat meninjau kontrak, mintalah data kontak ulang, penyelesaian pada kontak pertama dan eskalasi selain waktu penanganan.
 
 **Perubahan staf belum membuktikan bahwa klien menghentikan kontrak BPO.** Dari sembilan kasus, belum ada yang sekaligus mengidentifikasi vendor lama, cakupan kontrak yang dihentikan, tanggal efektif dan pengalihan penuh proses tersebut kepada AI. Sampel sengaja mencakup peluncuran, uji coba, pembatalan dan satu pembanding tanpa AI. Jangan menafsirkan hasilnya sebagai estimasi frekuensi penggantian vendor.
 
@@ -12,7 +12,7 @@
 
 | Observasi | Interpretasi |
 |---|---|
-| R01–R02 | [Deloitte, hlm. 14](Industry_Reports/Deloitte_Global_Outsourcing_Survey_2024.pdf#page=14) menunjukkan selisih 17 poin persentase antara pengguna managed/operate dan kelompok lain (88% dan 71%). Profil dan ukuran kedua kelompok tidak dirinci pada grafik. |
+| R01–R02 | [Deloitte, hlm. 14](https://www.deloitte.com/content/dam/assets-shared/docs/services/consulting/2025/global-outsourcing-survey-2024.pdf#page=14) menunjukkan selisih 17 poin persentase antara pengguna managed/operate dan kelompok lain (88% dan 71%). Profil dan ukuran kedua kelompok tidak dirinci pada grafik. |
 | R03 | [TP, laporan 2024](https://www.tp.com/media/ym0pt3df/tp_integrated_report_2024.pdf#page=8) melaporkan kepuasan klien 82%. Ini hasil survei perusahaan. Tidak tersedia dasar untuk menyimpulkan posisi TP di pasar Indonesia. |
 | R04–R09 | [Whitelane 2025/26](https://whitelane.com/europe-2025-2026/) melaporkan skor kepuasan rata-rata layanan TI 76%. Sebanyak 70% relasi layanan TI dan 61% relasi cloud dinilai puas atau sangat puas. Skor dan proporsi menjawab pertanyaan berbeda. Jangan gabungkan data negara dengan agregat Eropa. |
 | R10–R12 | [Genpact](https://www.genpact.com/content/dam/genpact/web/insight/documents/sustainibility-report.pdf.coredownload.inline.pdf#page=64) melaporkan NPS+ naik dari 60 ke 63. Skala khusus ini tidak bisa dipakai untuk menyusun peringkat langsung dengan [Customer NPS TaskUs](https://ir.taskus.com/static-files/0feaf378-dcd7-4828-87a8-4d51f50e8c7f#page=7) sebesar 71. Keduanya dalam poin. |
@@ -33,7 +33,7 @@
 
 ## Implikasi bagi hipotesis
 
-[ISG, hlm. 13](Industry_Reports/ISG_Global_State_of_BPO_2026.pdf#page=13) mencatat 64% pembeli mengharapkan volume kerja bertambah hingga akhir 2027, sementara 40% mengharapkan kenaikan staf alih daya. Selisih 24 poin persentase membandingkan ekspektasi responden. Angka itu tidak dapat dijadikan asumsi kenaikan produktivitas 24%.
+[ISG, hlm. 13](https://isg-one.com/docs/default-source/default-document-library/state-of-bpo-report-2026.pdf#page=13) mencatat 64% pembeli mengharapkan volume kerja bertambah hingga akhir 2027, sementara 40% mengharapkan kenaikan staf alih daya. Selisih 24 poin persentase membandingkan ekspektasi responden. Angka itu tidak dapat dijadikan asumsi kenaikan produktivitas 24%.
 
 | Hipotesis | Data yang masih dibutuhkan |
 |---|---|

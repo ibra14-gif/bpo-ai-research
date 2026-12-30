@@ -8,8 +8,14 @@ What if the client paid for each resolved case instead?
 
 At IDR 9,500 per resolution, the provider earns IDR 95 million less each month if the client accepts 85,000 cases as resolved instead of 95,000. That gives both sides a reason to agree on how to count repeat contacts.
 
-If a customer calls back tomorrow about the same issue, should yesterday’s ticket still count as a paid resolution?
-
 I explored this question in an independent study of business process outsourcing. I used SQL and Python to analyze five global providers’ FY2020–25 financial results. The carousel uses a separate Excel simulation with hypothetical prices and volumes.
+
+Try the simulator and move acceptance from 95% to 85%.
+https://bpo-ai-research.vercel.app/dashboard#simulator
+
+Explore the data and code on GitHub.
+https://github.com/ibra14-gif/bpo-ai-research
+
+If a customer calls back tomorrow about the same issue, should yesterday’s ticket still count as a paid resolution?
 
 #BusinessStrategy #BPO #ArtificialIntelligence

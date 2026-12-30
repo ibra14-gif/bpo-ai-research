@@ -16,7 +16,8 @@ files = {
     '08_Presentation/Executive_Deck.pptx': 'slides.pptx',
     '04_Analysis/Excel/Contract_Model.xlsx': 'contract-model.xlsx',
     '04_Analysis/SQL/results/company_trends.csv': 'company-trends.csv',
-    '09_LinkedIn_Content/Ready_EN/Who_captures_the_value_of_AI_v2.pdf': 'carousel.pdf',
+    '09_LinkedIn_Content/Ready_EN/Who_captures_the_value_of_AI.pdf': 'carousel.pdf',
+    '09_LinkedIn_Content/Siap_Posting/Siapa_yang_Menikmati_Penghematan_AI.pdf': 'carousel-id.pdf',
 }
 repo = 'https://github.com/ibra14-gif/bpo-ai-research/blob/main/'
 out.mkdir(parents=True, exist_ok=True)

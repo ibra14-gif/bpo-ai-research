@@ -31,14 +31,16 @@ Pada [uji coba iX Hero](https://www.concentrix.com/about/news/concentrix-launche
 
 | File | Unit dan kunci |
 |---|---|
-| [Inisiatif](../03_Data/Processed/ai_adoption_implementation.csv) | 17 catatan dengan event_id unik. Tahap mencakup peluncuran, pilot, produksi klien, penggunaan internal, penawaran, kemitraan dan akuisisi. Satu produk dapat muncul di lebih dari satu tahap. |
+| [Inisiatif](../03_Data/Processed/ai_adoption_implementation.csv) | 18 catatan dengan event_id unik. Tahap mencakup peluncuran, pilot, produksi klien, penggunaan internal, penawaran, kemitraan dan akuisisi. Satu produk dapat muncul di lebih dari satu tahap. |
 | [Indikator](../03_Data/Processed/ai_outcomes.csv) | 25 ukuran dengan metric_id unik. Hubungkan melalui event_id. Baca qualifier untuk membedakan batas, rentang, angka sebelum dan sesudah. Setiap sumber dapat ditelusuri melalui source_id. |
 | [Panel gabungan](../03_Data/Processed/ai_financial_panel.csv) | 30 pasangan unik company_id dan fiscal_year. Nilai pendapatan dalam mata uang penuh. ai_revenue_usd hanya tersedia untuk TaskUs 2023–2025. |
 | [Matriks bukti](../03_Data/Evidence_Matrix/BPO_Research_Evidence_Matrix.xlsx) | E060–E070 adalah 11 indikator pilihan. E069 dan E070 merupakan pasangan sebelum dan sesudah dalam satu kasus. Infomedia dan Klarna sudah tercatat sebelumnya. |
 
 **Waktu.** report_year adalah tahun pengungkapan atau tahun fiskal terkait. implementation_year diisi hanya jika sumber menyatakan awal operasi. measurement_year dapat kosong walau rilis memiliki tanggal. country menandai cakupan bukti, dengan Global untuk grup atau kasus tanpa lokasi spesifik. Ini bukan negara kantor pusat.
 
-**Penggabungan.** Dua belas catatan terhubung ke delapan pasangan grup dan tahun. Lima sisanya mencakup operasi lokal, pembanding Klarna, serta TTEC tahun 2026. Gunakan panel satu baris per grup dan tahun untuk menghitung pendapatan. Menggabungkan indikator mentah langsung ke nilai keuangan dapat menggandakan pendapatan. Concentrix menutup FY pada November.
+**TaskUs 2025.** Pada 27 Februari 2025, TaskUs [meluncurkan layanan konsultasi AI agentik](https://ir.taskus.com/news-releases/news-release-details/taskus-launches-agentic-ai-consulting-practice-lead-businesses/). Catatan AI018 (S52) menunjukkan penawaran untuk klien. Sumber ini tidak menetapkan tahun mulai penggunaan internal atau hasil operasional.
+
+**Penggabungan.** Tiga belas catatan terhubung ke sembilan pasangan grup dan tahun. Lima sisanya mencakup operasi lokal, pembanding Klarna, serta TTEC tahun 2026. Gunakan panel satu baris per grup dan tahun untuk menghitung pendapatan. Menggabungkan indikator mentah langsung ke nilai keuangan dapat menggandakan pendapatan. Concentrix menutup FY pada November.
 
 **Nilai kosong.** Angka 0 di ai_records berarti belum ada catatan dalam koleksi ini. Kolom automation_rate sengaja kosong karena pangsa chat yang ditangani AI tidak menjelaskan jumlah kasus yang tuntas tanpa bantuan manusia. cost_savings hanya tersedia untuk estimasi klien Klarna. productivity_change Infomedia adalah batas atas. Persentase CSV ditulis sebagai desimal dan penurunan sebagai besaran positif.
 

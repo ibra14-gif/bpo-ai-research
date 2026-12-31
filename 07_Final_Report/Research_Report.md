@@ -51,7 +51,7 @@ That distinction connects the research questions. Client value depends on whethe
 | Evidence | Observation unit | Question it can address |
 |---|---|---|
 | Five providers | 30 group-years | How did reported results change? |
-| AI register | 17 activities, 25 metrics | What did each company report? |
+| AI register | 18 activities, 25 metrics | What did each company report? |
 | Client register | 16 indicators, 15 values | Whose experience did it measure? |
 | Case review | Nine selected cases | Did the previous supplier lose scope? |
 | Simulation | One hypothetical month | Who bears the cost of rework? |
@@ -183,19 +183,19 @@ TaskUs disclosed USD 214.218 million of AI Services revenue in FY2025. The categ
 |---|---:|---:|---:|
 | FY2023 | 131.680 | 14.25% | 1 |
 | FY2024 | 135.107 | 13.58% | 2 |
-| FY2025 | 214.218 | 18.10% | 0 |
+| FY2025 | 214.218 | 18.10% | 1 |
 
-### A missing event is a reporting gap
+### What the consulting launch tells us
 
-The register contains 17 activities. Twelve link to eight group-years, four concern organizations outside the group sample and one falls after FY2025. The remaining 22 group-years have no matching activity record. Even TaskUs has no FY2025 match despite reporting its largest AI Services sales figure in this series.
+TaskUs [launched its Agentic AI Consulting Practice](https://ir.taskus.com/news-releases/news-release-details/taskus-launches-agentic-ai-consulting-practice-lead-businesses/) on February 27, 2025. This client offering tells us little about employee usage. Of 18 activities, 13 match nine company-years. Four involve other organizations and one falls outside the period. The remaining 21 company-years have no matching record.
 
-None of the twelve linked records identifies the year implementation began. Assigning the press release year as a start date could reverse the apparent sequence of investment and performance. The evidence cannot support a comparison between adopters and non-adopters.
+None of the thirteen linked records identifies the year implementation began. Assigning the press release year as a start date could reverse the apparent sequence of investment and performance. The evidence cannot support a comparison between adopters and non-adopters.
 
 ### How to close the gap
 
 Ask for the date a tool first handled live traffic, the share of eligible cases it actually touched and a log of changes to routing rules. Keep purchases, pilots and customer deployments separate. A contract to buy cloud capacity provides no direct measure of agent usage.
 
-> Sources · TaskUs FY2025 annual filing, revenue note, page 75. Activity register AI001–AI017. The financial panel separates AI Services revenue from cost savings.
+> Sources · TaskUs FY2025 annual filing, revenue note, page 75. Activity register AI001–AI018. The financial panel separates AI Services revenue from cost savings.
 
 ---
 

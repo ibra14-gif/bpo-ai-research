@@ -136,8 +136,8 @@ def main():
     subprocess.run([sys.executable, '-X', 'utf8', str(Path(__file__).with_name('audit_day7.py'))],
                    check=True, stdout=sys.stderr)
     tables = build()
-    expected = dict(financial_panel=30, ai_events=17, ai_outcomes=25,
-                    client_satisfaction=16, replacement_cases=9, workforce_outcomes=7, sources=39)
+    expected = dict(financial_panel=30, ai_events=18, ai_outcomes=25,
+                    client_satisfaction=16, replacement_cases=9, workforce_outcomes=7, sources=40)
     require({k: len(v) for k, v in tables.items()} == expected, 'Review new coverage')
     counts = Counter(r['financial_key'] for r in tables['ai_events'].values())
     for key, row in tables['financial_panel'].items():

@@ -7,12 +7,12 @@ Gunakan **financial_panel** untuk analisis perusahaan per tahun. Tabel ini sudah
 | Tabel | Baris | Kunci unik | Isi satu baris |
 |---|---:|---|---|
 | [financial_panel](financial_panel.csv) | 30 | financial_key | Satu grup dan tahun fiskal, gabungan dua tabel keuangan Day 4–5 |
-| [ai_events](ai_events.csv) | 17 | event_id | Satu kegiatan yang dilaporkan, termasuk peluncuran dan pilot |
+| [ai_events](ai_events.csv) | 18 | event_id | Satu kegiatan yang dilaporkan, termasuk peluncuran dan pilot |
 | [ai_outcomes](ai_outcomes.csv) | 25 | metric_id | Satu ukuran atau komitmen terkait event_id |
 | [client_satisfaction](client_satisfaction.csv) | 16 | research_id | Satu indikator untuk populasi dan periode tertentu |
 | [replacement_cases](replacement_cases.csv) | 9 | case_id | Satu kasus, dengan event_id jika tersedia |
 | [workforce_outcomes](workforce_outcomes.csv) | 7 | id | Satu hasil survei atau ekspektasi tenaga kerja |
-| [sources](sources.csv) | 39 | source_id | Satu ID dari gabungan register AI dan Day 6 |
+| [sources](sources.csv) | 40 | source_id | Satu ID dari gabungan register AI dan Day 6 |
 
 ## Aturan impor
 
@@ -28,8 +28,8 @@ CSV menggunakan UTF-8, pemisah koma, tanda kutip ganda dan titik desimal. Baca s
 
 ### Kegiatan, kasus dan sumber
 
-- `ai_records` menghitung kegiatan berdasarkan `report_year`. Ada 8 baris dengan kegiatan dan 22 dengan `ai_coverage=no_record`. Penggunaan AI pada 22 baris tersebut belum diketahui.
-- `link_status` memisahkan 12 kegiatan terkait panel, empat di luar sampel grup dan satu di luar periode. Tahun implementasi hanya diketahui untuk AI017. Gunakan `implementation_year` dan `measurement_year` sesuai fungsi masing-masing.
+- `ai_records` menghitung kegiatan berdasarkan `report_year`. Ada 9 baris dengan kegiatan dan 21 dengan `ai_coverage=no_record`. Penggunaan AI pada 21 baris tersebut belum diketahui.
+- `link_status` memisahkan 13 kegiatan terkait panel, empat di luar sampel grup dan satu di luar periode. Tahun implementasi hanya diketahui untuk AI017. Gunakan `implementation_year` dan `measurement_year` sesuai fungsi masing-masing.
 - `value_unit=fraction` berarti 0,20 dibaca 20%. Pertahankan `unit`, `qualifier`, `upper_value` dan `status` saat membandingkan angka. Bedakan batas atas, rentang, realisasi dan rencana. AI014 dan AI017 memuat ringkasan yang juga tercatat pada M022 dan M023.
 - Periode survei lintas tahun seperti 2024/25 disimpan utuh dengan `start_year` 2024 dan `end_year` 2025. Jangan menggandakan observasi ke dua tahun. Nilai R15 tidak dipublikasikan dalam sumber yang dicatat. Periksa `sample_status` sebelum pembobotan.
 - `shared_metric_id` menghubungkan R13 dan R14 ke M008 dan M009. Gunakan satu tabel saja untuk menghitung perubahan CSAT. `confirmation_status=unconfirmed` menunjukkan bukti penggantian penuh belum cukup.

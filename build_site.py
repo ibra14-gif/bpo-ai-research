@@ -15,6 +15,7 @@ files = {
     '07_Final_Report/Executive_Summary.pdf': 'brief.pdf',
     '08_Presentation/Executive_Deck.pptx': 'slides.pptx',
     '04_Analysis/Excel/Contract_Model.xlsx': 'contract-model.xlsx',
+    '03_Data/Processed/BPO_AI_Adoption.xlsx': 'ai-activity-register.xlsx',
     '04_Analysis/SQL/results/company_trends.csv': 'company-trends.csv',
     '09_LinkedIn_Content/Post_01_AI_Savings/Ready_EN/Who_captures_the_value_of_AI.pdf': 'carousel.pdf',
     '09_LinkedIn_Content/Post_01_AI_Savings/Ready_ID/Siapa_yang_Menikmati_Penghematan_AI.pdf': 'carousel-id.pdf',

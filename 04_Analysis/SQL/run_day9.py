@@ -90,8 +90,8 @@ def verify(results):
     for r in results['company_trends']:
         growth = (r['revenue_2025']/r['revenue_2020'])**0.2 - 1
         check(abs(growth*100-r['revenue_cagr_pct']) < 0.000051, 'CAGR')
-    check(sum(r['event_count'] for r in results['ai_reporting']) == 17, 'events')
-    check(sum(r['reported_events'] for r in annual) == 12, 'linked events')
+    check(sum(r['event_count'] for r in results['ai_reporting']) == 18, 'events')
+    check(sum(r['reported_events'] for r in annual) == 13, 'linked events')
     check(len({r['event_id'] for r in results['indonesia_events']}) == 3, 'Indonesia')
     check([r['change_pp'] for r in results['csat_comparison']] == [9.8], 'CSAT')
     check(len(results['case_review']) == 9 and len(results['staffing_evidence']) == 7, 'cases')

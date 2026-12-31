@@ -78,7 +78,7 @@ linked=[e for e in events if e['financial_key']]
 print('Linked activities',len(linked),'known dates',sum(bool(e['implementation_year']) for e in linked))
 print('Firm-years without a report',sum(r['ai_coverage']=='no_record' for r in rows))
 for r in series['TASK'][-3:]: print(r['fiscal_year'], r['ai_services_share_pct'],'% AI Services share, events',r['reported_events'])""")
-md('TaskUs reports AI Services sales even in 2025, when the register records no activity for that group. Product sales and internal use measure different things. Without timing or comparable exposure, the panel cannot identify an AI effect.')
+md('TaskUs announced its Agentic AI Consulting Practice in 2025 (AI018). The launch and USD 214.2 million in AI Services revenue describe services for clients. Neither establishes when staff began using AI. Without timing or comparable exposure, the panel cannot identify an AI effect.')
 for i,c in enumerate(cells): c['id']=f'bpo-{i:02}'
 here.joinpath('BPO_EDA.ipynb').write_text(json.dumps(dict(cells=cells,nbformat=4,nbformat_minor=5,metadata={'kernelspec':{'name':'python3','language':'python','display_name':'Python 3'}}),ensure_ascii=False,indent=1),encoding='utf8')
 for c in cells:

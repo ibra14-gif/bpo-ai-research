@@ -1,26 +1,22 @@
-Pada 2025, TaskUs membukukan pendapatan USD 214,2 juta dari AI Services.
+Pada 2025, TaskUs membukukan pendapatan USD 214,2 juta dari AI Services. Bisakah angka itu menjawab apakah AI membuat karyawannya lebih produktif?
 
-Saat saya mencari nama TaskUs di daftar proyek AI yang saya susun dari laporan publik untuk tahun yang sama, hasilnya nol.
+Pertanyaan ini muncul dalam riset mandiri saya sebagai mahasiswa Sistem Informasi. Saya menggunakan SQL untuk mencocokkan laporan aktivitas AI dengan data keuangan lima perusahaan alih daya.
 
-Apa arti angka nol itu?
+AI Services menyumbang 18,1% pendapatan TaskUs. Angka ini menunjukkan berapa yang dibayar klien untuk layanan yang mendukung sistem AI mereka.
 
-Sebagai mahasiswa Sistem Informasi, saya menggunakan SQL untuk mencocokkan laporan aktivitas AI dengan data keuangan lima perusahaan alih daya.
+Untuk memahami bagaimana karyawan memakai AI sehari-hari, saya perlu melihat cara kerja timnya.
 
-TaskUs memperoleh pendapatan dengan membantu klien membangun dan menjalankan sistem AI. Untuk mengetahui seberapa sering karyawan TaskUs sendiri memakai AI, saya perlu data lain.
+Contohnya tim MoneyLion. Saat TaskUs mengumumkan AssistAI pada Februari 2024, tim itu sudah memakainya untuk mencari jawaban dalam dokumen perusahaan.
 
-Salah satu contoh yang menarik perhatian saya adalah AssistAI.
+Kalau tanggal pengumuman saya jadikan patokan untuk membandingkan kinerja sebelum dan sesudah adopsi, sebagian kasus dalam periode “sebelum” mungkin sudah ditangani dengan AI.
 
-Saat TaskUs mengumumkan AssistAI pada 2024, tim MoneyLion sudah memakainya untuk mencari jawaban di dokumen perusahaan. Saya bisa memastikan tahun pengumumannya. Kapan tim itu pertama kali menggunakan AssistAI masih belum jelas.
+Dari 18 aktivitas yang saya catat, 13 cocok dengan perusahaan dan tahun buku dalam sampel 2020–2025. Untuk 13 catatan itu, saya belum bisa memastikan tahun pertama pemakaian AI.
 
-Dari 17 aktivitas yang saya catat, 12 cocok dengan perusahaan dan tahun buku dalam sampel 2020–2025. Untuk seluruh 12 aktivitas itu, saya belum bisa memastikan tahun pertama pemakaiannya.
+Kalau meneliti tim layanan pelanggan, saya akan mulai dari tiket pelanggan pertama yang ditangani dengan AI. Lalu saya akan mengukur seberapa sering agen memakainya dan apakah pelanggan perlu menghubungi tim lagi untuk masalah yang sama.
 
-Di dashboard, ada satu aktivitas dengan tahun mulai yang jelas. Aktivitas itu berasal dari perusahaan di luar sampel.
-
-Untuk 12 aktivitas tadi, saya memilih mengosongkan kolom tahun mulai. Kalau tanggal pengumuman jadi patokan, bisa saja tim sudah memakai AI selama berbulan-bulan dalam periode yang saya anggap “sebelum”.
-
-Daftar lengkap 17 aktivitas beserta sumbernya bisa dilihat di sini.
+Daftar aktivitas dan sumbernya bisa dilihat di sini.
 https://bpo-ai-research.vercel.app/dashboard#evidence
 
-Kalau Anda mengukur adopsi AI di tim layanan pelanggan, kapan Anda mulai menghitungnya? Saat agen pertama kali memakai AI untuk menangani tiket pelanggan, atau saat pemakaiannya sudah rutin?
+Bayangkan rata-rata waktu penanganan turun dari delapan menit menjadi enam menit, tetapi lebih banyak pelanggan harus menelepon kembali. Apa yang akan Anda periksa sebelum memperluas penggunaan AI ke seluruh tim?
 
 #DataAnalytics #AIAdoption #BPO

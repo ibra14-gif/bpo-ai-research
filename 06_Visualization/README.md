@@ -3,7 +3,7 @@
 Buka [dashboard interaktif](https://bpo-ai-research.vercel.app/dashboard) atau [simulator kontrak](https://bpo-ai-research.vercel.app/dashboard#simulator). Untuk penggunaan offline, unduh [Dashboard.html](Dashboard.html) lalu buka di browser.
 
 1. Performance membandingkan pertumbuhan dan margin menurut tahun fiskal. N/A menunjukkan nilai yang tidak bisa dihitung.
-2. AI evidence menyaring 17 kegiatan menurut pasar. Tautan pada nama kegiatan menuju publikasi asal.
+2. AI evidence menyaring 18 kegiatan menurut pasar. Tautan pada nama kegiatan menuju publikasi asal.
 3. Contract simulator menghitung kontribusi pada 100.000 kasus per bulan. Otomatisasi 0% menonaktifkan biaya platform. Penerimaan 0% tidak memiliki tarif impas berbasis hasil.
 
 ## Power BI

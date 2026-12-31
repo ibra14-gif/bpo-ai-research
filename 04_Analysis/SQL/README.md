@@ -18,11 +18,11 @@
 
 - **Profitabilitas.** Concentrix dan TTEC mengalami rugi operasi FY2025 meskipun pendapatan per pekerjanya meningkat sejak FY2020. Margin mencakup penurunan nilai aset masing-masing USD 1.527,726 juta dan USD 207,367 juta. Untuk analisis lanjutan, tandai pula perubahan cakupan grup akibat Webhelp dan Majorel sebagaimana dijelaskan dalam [catatan Day 4](../../02_Secondary_Research/Financial_Data_Day_4.md).
 - **Tenaga kerja.** Ada 28 rasio pendapatan per pekerja dan 22 perubahan tahunan yang dapat dihitung. Data Genpact 2025 dan TTEC 2023 hanya memberikan batas bawah jumlah pekerja. Perubahan TTEC 2024 juga kosong karena tidak ada rasio pembanding 2023.
-- **Penjualan layanan AI.** Pangsa AI Services dalam pendapatan TaskUs bergerak dari 14,25% pada 2023 ke 13,58% pada 2024 dan 18,10% pada 2025. Pada 2025, register tidak memuat kegiatan baru TaskUs. Penjualan layanan dan jumlah kegiatan yang dilaporkan mengukur hal berbeda.
+- **Penjualan layanan AI.** Pangsa AI Services dalam pendapatan TaskUs bergerak dari 14,25% pada 2023 ke 13,58% pada 2024 dan 18,10% pada 2025. Catatan AI018 memuat peluncuran layanan konsultasi AI agentik pada 2025. Penjualan layanan dan jumlah kegiatan yang dilaporkan mengukur hal berbeda.
 
 ## Apa yang dapat dikatakan tentang AI?
 
-[Rekap kegiatan](results/ai_reporting.csv) mencakup 17 kegiatan dalam 16 kelompok tahun, tahap dan status keterkaitan. Sebanyak 12 kegiatan terhubung ke delapan dari 30 observasi grup–tahun. Tidak satu pun dari 12 kegiatan tersebut memiliki tahun implementasi yang diketahui. Untuk 22 observasi lainnya, cakupan laporan tidak cukup untuk menetapkan apakah AI digunakan. Panel ini belum mendukung estimasi dampak AI terhadap margin atau produktivitas.
+[Rekap kegiatan](results/ai_reporting.csv) mencakup 18 kegiatan dalam 17 kelompok tahun, tahap dan status keterkaitan. Sebanyak 13 kegiatan terhubung ke sembilan dari 30 observasi grup–tahun. Tidak satu pun dari 13 kegiatan tersebut memiliki tahun implementasi yang diketahui. Untuk 21 observasi lainnya, cakupan laporan tidak cukup untuk menetapkan apakah AI digunakan. Panel ini belum mendukung estimasi dampak AI terhadap margin atau produktivitas.
 
 [Tiga kegiatan Indonesia](results/indonesia_events.csv) menghasilkan empat baris karena Infomedia melaporkan dua metrik. Klaim kenaikan trafik hingga 30% dengan jumlah pekerja tetap dan peningkatan produktivitas agen hingga 20% mencakup gabungan AI, otomasi dan analitik. TP Indonesia dan Transcosmos Indonesia tercatat pada tahap peluncuran. Panel keuangan grup tidak memisahkan operasi Indonesia.
 

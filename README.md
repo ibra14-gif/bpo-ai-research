@@ -9,7 +9,9 @@ Business process outsourcing in Indonesia and five global providers · FY2020–
 
 TaskUs · Revenue per employee, 2020–2025 · [English PDF](09_LinkedIn_Content/Post_02_TaskUs/Ready_EN/TaskUs_Revenue_per_Employee.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_02_TaskUs/Ready_ID/TaskUs_Pendapatan_per_Karyawan.pdf)
 
-TaskUs · What counts as AI adoption? · [English PDF](09_LinkedIn_Content/Post_03_AI_Adoption/Ready_EN/What_Counts_as_AI_Adoption.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_03_AI_Adoption/Ready_ID/Kapan_AI_Disebut_Sudah_Digunakan.pdf)
+TaskUs · Does selling AI mean using AI? · [English PDF](09_LinkedIn_Content/Post_03_AI_Adoption/Ready_EN/What_Counts_as_AI_Adoption.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_03_AI_Adoption/Ready_ID/Kapan_AI_Disebut_Sudah_Digunakan.pdf)
+
+[AI activity register (Excel)](03_Data/Processed/BPO_AI_Adoption.xlsx) · [Explore the evidence](https://bpo-ai-research.vercel.app/dashboard#evidence)
 
 ## The pricing question
 
@@ -25,7 +27,7 @@ These figures assume the buyer can immediately reduce its staffing order and the
 
 ## What the company data shows
 
-TaskUs recorded the highest compound annual revenue growth in the sample at 19.88%. Genpact had the highest FY2025 operating margin at 14.77%. The 12 AI activities linked to the financial panel lack confirmed implementation years. The data cannot establish how much AI contributed to either result.
+TaskUs recorded the highest compound annual revenue growth in the sample at 19.88%. Genpact had the highest FY2025 operating margin at 14.77%. The 13 AI activities linked to the financial panel lack confirmed implementation years. The data cannot establish how much AI contributed to either result.
 
 The [company comparison](04_Analysis/SQL/results/company_trends.csv) covers Teleperformance, Concentrix, Genpact, TTEC and TaskUs. Each group retains its reporting currency. The model above uses separate, hypothetical Indonesian prices and volumes.
 
@@ -55,6 +57,6 @@ python verify_release.py
 python build_site.py
 ```
 
-The scripts replace generated data, notebook and dashboard files. Review the Excel assumptions, slides and report separately after changing inputs. Open `index.html` locally to explore the portfolio. The static site build stages fourteen public files in `dist/bpo-ai-research` for Vercel.
+The scripts replace generated data, notebook and dashboard files. Review the Excel assumptions, slides and report separately after changing inputs. Open `index.html` locally to explore the portfolio. The static site build stages fifteen public files in `dist/bpo-ai-research` for Vercel.
 
 **Ibrahim** · Information Systems student, Universitas Pembangunan Nasional “Veteran” Yogyakarta

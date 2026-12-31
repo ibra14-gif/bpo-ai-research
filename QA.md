@@ -22,3 +22,9 @@ The English [LinkedIn carousel](09_LinkedIn_Content/Post_01_AI_Savings/Ready_EN/
 Run the commands in [README](README.md) in sequence. The release check tests this specific snapshot. Review the expected figures when extending the period. Files in the interview results folder, source report PDFs and the three imported research texts stay local by default. Research notes link to the original publishers. The final report names the original publishers and links to the public sources.
 
 Review the model assumptions before using them for a real contract. No company supplied the illustrative prices, service volumes or technology costs. The [interview protocol](05_Primary_Research/Interview_Guide/Guide.md) covers consent and evidence collection for a future update.
+
+## AI adoption update
+
+[TaskUs announced its consulting practice](https://ir.taskus.com/news-releases/news-release-details/taskus-launches-agentic-ai-consulting-practice-lead-businesses/) on February 27, 2025. AI018 (S52) records a launch with no verified internal start date. The curated register now has 18 activities. Thirteen match nine of 30 company-years. The other 21 company-years have no matching activity in this sample. Financial totals and the 25 outcome metrics are unchanged.
+
+The [English](09_LinkedIn_Content/Post_03_AI_Adoption/Ready_EN/What_Counts_as_AI_Adoption.pdf) and [Indonesian](09_LinkedIn_Content/Post_03_AI_Adoption/Ready_ID/Kapan_AI_Disebut_Sudah_Digunakan.pdf) carousels each contain six pages. The final comparison uses hypothetical service times and repeat contacts.

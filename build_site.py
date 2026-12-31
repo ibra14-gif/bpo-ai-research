@@ -20,6 +20,8 @@ files = {
     '09_LinkedIn_Content/Post_01_AI_Savings/Ready_ID/Siapa_yang_Menikmati_Penghematan_AI.pdf': 'carousel-id.pdf',
     '09_LinkedIn_Content/Post_02_TaskUs/Ready_EN/TaskUs_Revenue_per_Employee.pdf': 'taskus.pdf',
     '09_LinkedIn_Content/Post_02_TaskUs/Ready_ID/TaskUs_Pendapatan_per_Karyawan.pdf': 'taskus-id.pdf',
+    '09_LinkedIn_Content/Post_03_AI_Adoption/Ready_EN/What_Counts_as_AI_Adoption.pdf': 'ai-adoption.pdf',
+    '09_LinkedIn_Content/Post_03_AI_Adoption/Ready_ID/Kapan_AI_Disebut_Sudah_Digunakan.pdf': 'ai-adoption-id.pdf',
 }
 repo = 'https://github.com/ibra14-gif/bpo-ai-research/blob/main/'
 out.mkdir(parents=True, exist_ok=True)

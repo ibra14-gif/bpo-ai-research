@@ -104,4 +104,8 @@ for lang in ('EN','ID'):
     check(len(re.findall(rb'/Type\s*/Page\b',next(folder.glob('*.pdf')).read_bytes()))==6,folder)
     text=read(folder/'Caption.txt').replace(',','.')
     check('7.15%' in text and '10.80%' in text,folder)
+    folder=posts/'Post_03_AI_Adoption'/('Ready_'+lang)
+    check(len(re.findall(rb'/Type\s*/Page\b',next(folder.glob('*.pdf')).read_bytes()))==5,folder)
+    text=read(folder/'Caption.txt').replace(',','.')
+    check('214.2' in text and 'https://bpo-ai-research.vercel.app/dashboard#evidence' in text,folder)
 print('PASS: links, SQL snapshot, notebook charts, PDF pages, slide notes, workbook formulas and scenarios, Power BI field references and LinkedIn figures.')

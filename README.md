@@ -9,6 +9,8 @@ Business process outsourcing in Indonesia and five global providers · FY2020–
 
 TaskUs · Revenue per employee, 2020–2025 · [English PDF](09_LinkedIn_Content/Post_02_TaskUs/Ready_EN/TaskUs_Revenue_per_Employee.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_02_TaskUs/Ready_ID/TaskUs_Pendapatan_per_Karyawan.pdf)
 
+TaskUs · What counts as AI adoption? · [English PDF](09_LinkedIn_Content/Post_03_AI_Adoption/Ready_EN/What_Counts_as_AI_Adoption.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_03_AI_Adoption/Ready_ID/Kapan_AI_Disebut_Sudah_Digunakan.pdf)
+
 ## The pricing question
 
 What happens when a contact center automates 20% of its cases but still charges for staffing capacity? In a hypothetical contract for 100,000 cases per month, the buyer saves **IDR 200 million**. The provider saves **IDR 60 million** after AI costs.
@@ -53,6 +55,6 @@ python verify_release.py
 python build_site.py
 ```
 
-The scripts replace generated data, notebook and dashboard files. Review the Excel assumptions, slides and report separately after changing inputs. Open `index.html` locally to explore the portfolio. The static site build stages twelve public files in `dist/bpo-ai-research` for Vercel.
+The scripts replace generated data, notebook and dashboard files. Review the Excel assumptions, slides and report separately after changing inputs. Open `index.html` locally to explore the portfolio. The static site build stages fourteen public files in `dist/bpo-ai-research` for Vercel.
 
 **Ibrahim** · Information Systems student, Universitas Pembangunan Nasional “Veteran” Yogyakarta

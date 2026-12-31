@@ -1,0 +1,26 @@
+TaskUs reported $214.2 million in AI Services revenue in 2025.
+
+When I looked up TaskUs for that same year in my list of publicly reported AI projects, I found zero entries.
+
+What did that zero actually mean?
+
+As an Information Systems student, I used SQL to match public reports of AI activity with financial data from five outsourcing companies.
+
+TaskUs earns revenue by helping clients build and run AI systems. To understand how often its own employees use AI, I’d need a different kind of evidence.
+
+One example changed how I read the dates.
+
+When TaskUs announced AssistAI in 2024, the team at MoneyLion was already using it to find answers in company documents. I could verify the announcement year. I couldn’t verify the year the team first used it.
+
+Of the 17 activities I tracked, 12 matched a company and fiscal year in my 2020–2025 sample. None of those 12 had a confirmed start year.
+
+The one activity with a known start year on the dashboard falls outside the five-company sample.
+
+I left the 12 missing dates blank. Otherwise, I could have counted months when a team was already using AI as part of the “before” period.
+
+You can explore all 17 activities and their sources here.
+https://bpo-ai-research.vercel.app/dashboard#evidence
+
+If you were tracking AI adoption in a support team, when would you start counting? The first customer ticket handled with AI, or the point when agents use it regularly?
+
+#DataAnalytics #AIAdoption #BPO

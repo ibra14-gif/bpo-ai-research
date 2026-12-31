@@ -1,0 +1,26 @@
+Pada 2025, TaskUs membukukan pendapatan USD 214,2 juta dari AI Services.
+
+Saat saya mencari nama TaskUs di daftar proyek AI yang saya susun dari laporan publik untuk tahun yang sama, hasilnya nol.
+
+Apa arti angka nol itu?
+
+Sebagai mahasiswa Sistem Informasi, saya menggunakan SQL untuk mencocokkan laporan aktivitas AI dengan data keuangan lima perusahaan alih daya.
+
+TaskUs memperoleh pendapatan dengan membantu klien membangun dan menjalankan sistem AI. Untuk mengetahui seberapa sering karyawan TaskUs sendiri memakai AI, saya perlu data lain.
+
+Salah satu contoh yang menarik perhatian saya adalah AssistAI.
+
+Saat TaskUs mengumumkan AssistAI pada 2024, tim MoneyLion sudah memakainya untuk mencari jawaban di dokumen perusahaan. Saya bisa memastikan tahun pengumumannya. Kapan tim itu pertama kali menggunakan AssistAI masih belum jelas.
+
+Dari 17 aktivitas yang saya catat, 12 cocok dengan perusahaan dan tahun buku dalam sampel 2020–2025. Untuk seluruh 12 aktivitas itu, saya belum bisa memastikan tahun pertama pemakaiannya.
+
+Di dashboard, ada satu aktivitas dengan tahun mulai yang jelas. Aktivitas itu berasal dari perusahaan di luar sampel.
+
+Untuk 12 aktivitas tadi, saya memilih mengosongkan kolom tahun mulai. Kalau tanggal pengumuman jadi patokan, bisa saja tim sudah memakai AI selama berbulan-bulan dalam periode yang saya anggap “sebelum”.
+
+Daftar lengkap 17 aktivitas beserta sumbernya bisa dilihat di sini.
+https://bpo-ai-research.vercel.app/dashboard#evidence
+
+Kalau Anda mengukur adopsi AI di tim layanan pelanggan, kapan Anda mulai menghitungnya? Saat agen pertama kali memakai AI untuk menangani tiket pelanggan, atau saat pemakaiannya sudah rutin?
+
+#DataAnalytics #AIAdoption #BPO

@@ -1,30 +1,26 @@
-TaskUs revenue per employee rose 7.15% in 2025.
+TaskUs revenue per employee grew 7.15% in 2025.
 
-It was also 10.80% lower than in 2020.
+I changed how I counted employees and got 2.42%.
 
-The difference is the year you start with.
+The company, revenue and reporting period stayed the same. Why did one choice make such a difference?
 
-For an independent project as an Information Systems student, I compared five outsourcing providers using SQL and Python. TaskUs caught my attention when I plotted all six years of data.
+As an Information Systems student, I used SQL and Python to compare five outsourcing providers for an independent research project. TaskUs stood out when I looked at how quickly its workforce grew.
 
-I divided annual revenue by the approximate number of employees at year-end. Here’s what that worked out to per employee.
+Imagine two people on the payroll on December 31. One joined in January, the other in December. Each counts as one employee, even though one worked eleven months longer.
 
-2020 — $20,256
-2024 — $16,864
-2025 — $18,069
+I tried two ways to calculate annual revenue per employee.
 
-In 2025, revenue grew faster than headcount. Over the full five years, headcount grew faster than revenue.
+Using year-end headcount, I got $16,864 in 2024 and $18,069 in 2025. That’s 7.15% growth.
 
-Does that mean employees became less productive?
+Using the average of the opening and closing counts, I got $18,563 and $19,013. That’s 2.42% growth.
 
-Imagine two people on the payroll on December 31. One started in January. The other joined in December. Each counts as one employee, even though they worked very different hours that year.
+The second method is an estimate. I didn’t have monthly staffing figures, so I couldn’t see exactly when people joined or left.
 
-That’s why I’d hesitate to use this ratio alone to judge a team’s performance or the impact of AI.
+Both methods show growth. Neither tells me whether a customer service team got better at solving problems. For that, I’d compare paid hours per 1,000 verified resolutions, including repeat calls.
 
-For a customer service team, I’d start with a different question. How many paid hours does it take to resolve 1,000 customer issues, including time spent on repeat calls?
+You can compare the two methods by company and year here.
+https://bpo-ai-research.vercel.app/dashboard#headcount
 
-To compare providers, choose “Revenue per employee growth” under Performance and change the fiscal year.
-https://bpo-ai-research.vercel.app/dashboard#performance
+If you were presenting revenue per employee to management, which headcount would you use, and why?
 
-What would you measure to make sure a faster team is actually solving more problems?
-
-#DataAnalytics #BPO #BusinessIntelligence
+#DataAnalytics #BusinessIntelligence #BPO

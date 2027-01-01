@@ -1,30 +1,26 @@
-Pendapatan per karyawan TaskUs naik 7,15% pada 2025 dibanding tahun sebelumnya.
+Pendapatan per karyawan TaskUs tumbuh 7,15% pada 2025.
 
-Kalau dibandingkan dengan 2020, angkanya justru turun 10,80%.
+Ketika saya mengubah cara menghitung jumlah karyawan, hasilnya menjadi 2,42%.
 
-Yang berubah hanya tahun pembandingnya.
+Perusahaan, pendapatan, dan periode yang saya bandingkan tetap sama. Mengapa hasilnya bisa berbeda sejauh itu?
 
-Sebagai mahasiswa Sistem Informasi, saya menggunakan SQL dan Python untuk membandingkan lima perusahaan alih daya dalam riset mandiri. Saat membuat grafik untuk enam tahun sekaligus, saya tertarik dengan pola yang muncul di TaskUs.
+Sebagai mahasiswa Sistem Informasi, saya menggunakan SQL dan Python untuk membandingkan lima perusahaan alih daya dalam riset mandiri. Pertumbuhan jumlah karyawan TaskUs menarik perhatian saya.
 
-Saya membagi pendapatan tahunan perusahaan dengan perkiraan jumlah karyawan pada akhir tahun. Berikut hasilnya per karyawan.
+Bayangkan dua orang yang tercatat sebagai karyawan pada 31 Desember. Yang satu masuk pada Januari, yang lain pada Desember. Keduanya dihitung satu orang, padahal masa kerja mereka tahun itu berbeda sebelas bulan.
 
-2020 — USD 20.256
-2024 — USD 16.864
-2025 — USD 18.069
+Saya mencoba dua cara menghitung pendapatan per karyawan.
 
-Selama 2025, pendapatan tumbuh lebih cepat daripada jumlah karyawan. Kalau dihitung sejak 2020, jumlah karyawan yang tumbuh lebih cepat.
+Dengan jumlah karyawan akhir tahun, hasilnya naik dari USD 16.864 pada 2024 menjadi USD 18.069 pada 2025. Pertumbuhannya 7,15%.
 
-Apakah itu berarti karyawan jadi kurang produktif?
+Dengan rata-rata jumlah karyawan awal dan akhir tahun, hasilnya naik dari USD 18.563 menjadi USD 19.013. Pertumbuhannya 2,42%.
 
-Bayangkan dua orang yang tercatat sebagai karyawan pada 31 Desember. Yang satu mulai bekerja sejak Januari, yang lain baru bergabung pada Desember. Keduanya sama-sama dihitung satu orang, padahal jam kerja mereka sepanjang tahun itu jauh berbeda.
+Metode kedua juga punya keterbatasan. Tanpa data bulanan, saya hanya bisa memperkirakan rata-rata jumlah karyawan sepanjang tahun.
 
-Karena itu, rasio ini saja belum cukup untuk menilai kinerja tim atau dampak AI.
+Kedua metode menunjukkan pertumbuhan. Namun, apakah tim layanan pelanggan makin efisien dalam menyelesaikan masalah? Untuk menjawabnya, saya akan membandingkan jam kerja berbayar per 1.000 kasus yang benar-benar selesai, termasuk waktu untuk menangani panggilan berulang.
 
-Untuk tim layanan pelanggan, saya ingin tahu berapa jam kerja berbayar yang dibutuhkan untuk menyelesaikan 1.000 masalah pelanggan, termasuk waktu untuk menangani panggilan berulang.
+Anda bisa membandingkan kedua metode berdasarkan perusahaan dan tahun di sini.
+https://bpo-ai-research.vercel.app/dashboard#headcount
 
-Di bagian Performance, pilih “Revenue per employee growth” lalu ubah tahun fiskal untuk membandingkan perusahaan.
-https://bpo-ai-research.vercel.app/dashboard#performance
+Kalau Anda diminta menyajikan pendapatan per karyawan kepada manajemen, jumlah karyawan mana yang akan Anda pakai sebagai pembagi? Mengapa?
 
-Kalau tim layanan pelanggan bekerja lebih cepat, apa yang akan Anda ukur untuk memastikan lebih banyak masalah benar-benar selesai?
-
-#DataAnalytics #BPO #BusinessIntelligence
+#DataAnalytics #BusinessIntelligence #BPO

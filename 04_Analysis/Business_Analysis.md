@@ -6,6 +6,8 @@
 
 [Hasil SQL](SQL/results/company_trends.csv) menunjukkan TaskUs tumbuh 19,88% per tahun secara majemuk selama FY2020–25, sementara pendapatan per pekerja turun 10,80% sepanjang periode. Genpact menghasilkan margin operasi FY2025 tertinggi sebesar 14,77%. Marjin Concentrix dan TTEC sudah mencakup beban penurunan nilai. [Analisis Python](Python/BPO_EDA.ipynb) menunjukkan korelasi pertumbuhan penjualan dengan perubahan margin berubah tanda ketika TaskUs dikeluarkan. Sampel ini tidak mengukur pengaruh AI.
 
+TaskUs mencatat pertumbuhan pendapatan per karyawan FY2025 sebesar 7,15% dengan jumlah karyawan akhir tahun dan 2,42% dengan estimasi rata-rata awal dan akhir tahun. Selisihnya 4,72 poin persentase berdasarkan angka sebelum pembulatan. Kedua metode belum memperhitungkan waktu perekrutan dan pengunduran diri sepanjang tahun secara penuh. Lihat [uji sensitivitas](SQL/results/headcount_sensitivity.csv).
+
 ## Pohon masalah
 
 1. Apakah volume berkurang? Pecah perubahan menjadi permintaan pelanggan, pangsa pekerjaan yang dialihdayakan dan jumlah kontak ulang per masalah.

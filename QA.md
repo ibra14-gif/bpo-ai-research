@@ -28,3 +28,7 @@ Review the model assumptions before using them for a real contract. No company s
 [TaskUs announced its consulting practice](https://ir.taskus.com/news-releases/news-release-details/taskus-launches-agentic-ai-consulting-practice-lead-businesses/) on February 27, 2025. AI018 (S52) records a launch with no verified internal start date. The curated register now has 18 activities. Thirteen match nine of 30 company-years. The other 21 company-years have no matching activity in this sample. Financial totals and the 25 outcome metrics are unchanged.
 
 The [English](09_LinkedIn_Content/Post_03_AI_Adoption/Ready_EN/What_Counts_as_AI_Adoption.pdf) and [Indonesian](09_LinkedIn_Content/Post_03_AI_Adoption/Ready_ID/Kapan_AI_Disebut_Sudah_Digunakan.pdf) carousels each contain six pages. The final comparison uses hypothetical service times and repeat contacts.
+
+## Revenue per employee sensitivity
+
+The [SQL view](04_Analysis/SQL/results/headcount_sensitivity.csv) and Python notebook independently reproduce TaskUs growth of 7.1469% using December headcount and 2.4223% with two-point estimates. Their unrounded difference is about 4.7246 percentage points. The second method needs three consecutive closing counts for annual growth. The dashboard defaults to TaskUs FY2025 under [Headcount](https://bpo-ai-research.vercel.app/dashboard#headcount). Both post 2 carousels use six pages.

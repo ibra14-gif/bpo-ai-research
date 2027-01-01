@@ -6,7 +6,11 @@ Buka [dashboard interaktif](https://bpo-ai-research.vercel.app/dashboard) atau [
 2. AI evidence menyaring 18 kegiatan menurut pasar. Tautan pada nama kegiatan menuju publikasi asal.
 3. Contract simulator menghitung kontribusi pada 100.000 kasus per bulan. Otomatisasi 0% menonaktifkan biaya platform. Penerimaan 0% tidak memiliki tarif impas berbasis hasil.
 
+4. [Headcount](https://bpo-ai-research.vercel.app/dashboard#headcount) membandingkan pertumbuhan pendapatan per karyawan dengan jumlah akhir tahun dan estimasi rata-rata dua titik. Pilih perusahaan dan tahun buku.
+
 ## Power BI
+
+Pada halaman Performance, ClosingGrowth dan TwoPointGrowth membandingkan kedua metode per perusahaan dan tahun. Hasil kosong jika jumlah karyawan tidak lengkap.
 
 Buka [BPO.pbip](Power_BI/BPO.pbip) bersama folder BPO.Report dan BPO.SemanticModel di Power BI Desktop yang mendukung PBIP dan PBIR. Lakukan Refresh untuk memuat tabel tertanam jika tampilan awal kosong. Model memakai tiga tabel independen, masing-masing untuk satu halaman. Tidak ada koneksi ke layanan eksternal.
 

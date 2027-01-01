@@ -1,9 +1,7 @@
-# 2. A productivity measure with two answers
+# 2. How headcount changes TaskUs revenue per employee
 
-Did TaskUs generate more revenue per employee in 2025? Compared with 2024, yes, by about 7%. Compared with 2020, the figure was about 11% lower.
+Using closing headcount, revenue per employee rose 7.15% in 2025 but remained 10.80% below 2020. The six-year trend uses the same definition throughout.
 
-I divided annual sales by approximate year-end headcount. That matters because new employees appear in the denominator even if they worked only part of the year.
+For the sensitivity test, hold 2024 and 2025 revenue fixed. Approximate year-end counts of 48,200, 59,000 and 65,500 give two-point means of 53,600 and 62,250. The resulting growth rate is 2.42%. The difference of 4.7246 percentage points uses unrounded ratios. Monthly headcount and hours worked remain unknown.
 
-For a contact center pilot, I would ask for paid hours per 1,000 verified resolutions and include repeat contacts. Which measure does your team use?
-
-Source — TaskUs financial disclosures for FY2020–25 and my company-year analysis.
+[Source data with filing links](../../../03_Data/Clean/financial_panel.csv) and [SQL results](../../../04_Analysis/SQL/results/headcount_sensitivity.csv). The proposed seven-day repeat-contact window is illustrative.

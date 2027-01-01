@@ -118,6 +118,32 @@
                 }
               },
               "queryRef": "Performance.Coverage"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Performance"
+                    }
+                  },
+                  "Property": "ClosingGrowth"
+                }
+              },
+              "queryRef": "Performance.ClosingGrowth"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Performance"
+                    }
+                  },
+                  "Property": "TwoPointGrowth"
+                }
+              },
+              "queryRef": "Performance.TwoPointGrowth"
             }
           ]
         }

@@ -34,7 +34,8 @@ def table(name,fields,rows):
     tables.append(dict(name=name,columns=cols,partitions=[dict(name=name,mode='import',source=dict(type='m',expression=expr))]))
 def pct(v):return float(v)/100 if v else None
 data=load('annual_performance')
-table('Performance',['Provider','FY','Currency','Growth/pct','Margin/pct','RevenuePerWorker/num','Basis','Coverage'],[[x['company_name'],x['fiscal_year'],x['currency'],pct(x['growth_pct']),pct(x['operating_margin_pct']),float(x['revenue_per_employee']) if x['revenue_per_employee'] else None,x['headcount_basis'],x['ai_coverage']] for x in data])
+sens={(r['company_id'],r['fiscal_year']):r for r in load('headcount_sensitivity')}
+table('Performance',['Provider','FY','Currency','Growth/pct','Margin/pct','RevenuePerWorker/num','Basis','Coverage','ClosingGrowth/pct','TwoPointGrowth/pct'],[[x['company_name'],x['fiscal_year'],x['currency'],pct(x['growth_pct']),pct(x['operating_margin_pct']),float(x['revenue_per_employee']) if x['revenue_per_employee'] else None,x['headcount_basis'],x['ai_coverage'],pct(x['rpe_growth_pct']),pct(sens[x['company_id'],x['fiscal_year']]['estimated_growth_pct'])] for x in data])
 table('Evidence',['Provider','Reported','Stage','Activity','Country','Source'],[[x[k] for k in ['company_name','report_year','adoption_stage','initiative','country','source_id']] for x in csv.DictReader((repo/'03_Data/Clean/ai_events.csv').read_text(encoding='utf8').splitlines())])
 scenarios=[]
 for scenario,share,accept in [('Manual',0,1),('Pilot',.2,.95),('Rework',.2,.85),('Scale',.4,.95)]:

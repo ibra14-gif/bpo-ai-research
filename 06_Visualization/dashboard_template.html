@@ -1,8 +1,8 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BPO / Contract economics</title>
 <style>
 *{box-sizing:border-box}body{font:16px/1.55 Arial;color:#071b49;background:#ffffff;margin:0}main{max-width:1060px;margin:auto;padding:32px 5%}h1{font:normal clamp(32px,5vw,58px)/1.1 "Baskerville Old Face",Georgia;margin:.5em 0}nav{display:flex;flex-wrap:wrap;border-bottom:1px solid #c4d2e8;margin:24px 0}button,select{font:inherit;background:transparent;border:0;color:inherit;padding:12px;cursor:pointer}button[aria-pressed=true]{color:#174cb8;border-bottom:4px solid}select{border:1px solid;border-radius:5px;padding:6px}h2{font:normal 30px "Baskerville Old Face",Georgia}article{margin:32px 0}.row{display:grid;grid-template-columns:24% 57% 19%;align-items:center;margin:14px 0}b{text-align:right}.track{background:#edf2fd;height:24px;position:relative}.bar{position:absolute;background:#174cb8;height:100%}small,footer{color:#395372}label{display:inline-block;margin:6px 20px 6px 0}table{border-collapse:collapse;width:100%;background:white}td,th{text-align:left;padding:10px;border-bottom:1px solid #d5dff0}th{background:#071b49;color:white}.scroll{overflow:auto}footer{margin-top:36px;border-top:1px solid;padding:16px 0}a{color:#174cb8}input{accent-color:#174cb8;max-width:100%}@media(max-width:580px){.row{font-size:13px;grid-template-columns:32% 46% 22%}button{padding:8px}.scroll{font-size:14px}}
-body{border-top:7px solid #174cb8}h1{max-width:760px}main>small{letter-spacing:1.4px;font-weight:bold;color:#174cb8}button[aria-pressed=true]{font-weight:bold}</style><main><small>IBRAHIM &nbsp; / &nbsp; INDEPENDENT RESEARCH &nbsp; / &nbsp; DEC 2026</small>
-<h1>Who captures the value of AI in outsourcing?</h1><nav><button>01 &nbsp; Performance</button><button>02 &nbsp; AI evidence</button><button>03 &nbsp; Contract simulator</button></nav>
+body{border-top:7px solid #174cb8}h1{max-width:760px}main>small{letter-spacing:1.4px;font-weight:bold;color:#174cb8}button[aria-pressed=true]{font-weight:bold}@media(max-width:580px){#sensitivity td,#sensitivity th{padding:7px 3px}#sensitivity .row{grid-template-columns:33% 43% 24%}select{max-width:100%}label{max-width:100%}}</style><main><small>IBRAHIM &nbsp; / &nbsp; INDEPENDENT RESEARCH &nbsp; / &nbsp; DEC 2026</small>
+<h1>Who captures the value of AI in outsourcing?</h1><nav><button>01 &nbsp; Performance</button><button>02 &nbsp; AI evidence</button><button>03 &nbsp; Contract simulator</button><button>04 &nbsp; Headcount</button></nav>
 <section><label>Fiscal year <select id="yr"></select></label><label>Measure <select id="measure"><option value="operating_margin_pct">Operating margin</option><option value="growth_pct">Revenue growth</option><option value="rpe_growth_pct">Revenue per employee growth</option></select></label><article id="annual"></article><p>Annual changes require two consecutive observations. Missing worker counts leave gaps. Acquisitions and impairment charges can affect comparisons.</p></section>
 <section hidden><label>Market <select id="country"><option>All</option></select></label><p>Of 18 activities, 13 match the five providers and fiscal years in the study. None of those 13 has a confirmed start year. The one known start date belongs to Klarna, outside the sample.</p><p><a href="../03_Data/Processed/BPO_AI_Adoption.xlsx">Download the activity register (Excel)</a></p><article id="activities"></article><p>Years refer to reporting. Stage labels follow the Indonesian register. A launch alone does not establish operational use.</p></section>
 <section hidden><p>Illustrative monthly workload of 100,000 cases. Move either slider to compare three fee structures on identical operating costs.</p>
@@ -10,12 +10,21 @@ body{border-top:7px solid #174cb8}h1{max-width:760px}main>small{letter-spacing:1
 <label>Acceptance <input id="accept" type="range" min="0" max="100" value="95"> <output id="bv"></output></label>
 <article id="model" aria-live="polite"></article>
 <details><summary>Pricing and cost assumptions</summary>One FTE handles 1,000 manual cases at IDR 7M payroll and IDR 10M fee. Fixed costs are IDR 150M plus IDR 40M when automation is active and IDR 2,000 per automated case. Outcome fees are IDR 9,500 per accepted case. Hybrid pricing combines IDR 400M with IDR 5,000 per accepted case. Payroll adjusts immediately. Repeat work has no additional cost in this scenario.</details></section>
+<section hidden>
+<h2>How much does the headcount method change growth?</h2>
+<label>Provider <select id="firm"></select></label>
+<label>Fiscal year <select id="fy"></select></label>
+<article id="sensitivity" aria-live="polite"></article>
+<p>Year-end uses the closing employee count. The two-point estimate averages the previous and current year-end counts. It cannot capture hiring and exits between those dates.</p>
+<p>Both methods divide annual revenue by the chosen count. Growth uses unrounded ratios. N/A indicates incomplete data, including counts reported only as lower bounds.</p>
+<a href="../04_Analysis/SQL/results/headcount_sensitivity.csv">Download all comparisons (CSV)</a>
+</section>
 <footer>FY2020–25 group accounts and selected disclosures through 2026. &nbsp; <a href="../index.html">Portfolio</a> &nbsp; <a href="../07_Final_Report/Research_Report.pdf">Read the study</a></footer></main>
 <script>
-const [panel,events]=DATA_PLACEHOLDER, el=id=>document.getElementById(id),fmt=v=>v.toLocaleString('en-US',{maximumFractionDigits:2});
+const [panel,events,staffing]=DATA_PLACEHOLDER, el=id=>document.getElementById(id),fmt=v=>v.toLocaleString('en-US',{maximumFractionDigits:2});
 const tabs=document.querySelectorAll('button');
 tabs.forEach((b,i)=>b.onclick=()=>{tabs.forEach((t,j)=>t.setAttribute('aria-pressed',i===j)); document.querySelectorAll('section').forEach((s,j)=>s.hidden=i!==j)});
-const views=['performance','evidence','simulator'];
+const views=['performance','evidence','simulator','headcount'];
 function selectView(){tabs[Math.max(0,views.indexOf(location.hash.slice(1)))].click()}
 tabs.forEach((tab,i)=>tab.addEventListener('click',()=>{if(location.hash!=='#'+views[i])history.replaceState(null,'','#'+views[i])}));
 window.addEventListener('hashchange',selectView);
@@ -27,7 +36,25 @@ function bars(rows,unit){
 function table(head,rows){return '<div class="scroll"><table><tr>'+head.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</table></div>'}
 for(let i=2025;i>=2020;i--)el('yr').add(new Option(i,i));
 new Set(events.map(x=>x.country)).forEach(x=>el('country').add(new Option(x,x)))
+for(const [id,name] of new Map(staffing.map(x=>[x.company_id,x.company_name]))) el('firm').add(new Option(name,id))
+el('firm').value='TASK'
+for(let year=2025;year>=2021;year--) el('fy').add(new Option(year,year))
+function drawStaffing(){
+ const year=+el('fy').value, company=el('firm').value
+ const pair=staffing.filter(x=>x.company_id===company && [year-1,year].includes(+x.fiscal_year))
+ const r=pair[1], num=v=>v===''?'N/A':fmt(+v)
+ const change=[['Year-end',r.closing_growth_pct],['Two-point estimate',r.estimated_growth_pct]]
+ const gap=r.gap_pp===''?'The estimated growth rate needs three consecutive closing counts.':
+   'Year-end growth minus estimated growth: '+Number(r.gap_pp).toFixed(4)+' percentage points (before rounding the two rates).'
+ el('sensitivity').innerHTML='<h2>'+r.company_name+' · Revenue per employee growth, FY'+(year-1)+'–'+year+'</h2>'+
+   bars(change.map(([name,v])=>[name,v===''?null:+v]),'%')+'<p>'+gap+'</p>'+
+   table(['Headcount and revenue per employee',year-1,year],[
+     ['Opening count','opening_count'],['Closing count','closing_count'],['Estimated average','estimated_count'],
+     ['Year-end ('+r.currency+')','closing_rpe'],['Two-point estimate ('+r.currency+')','estimated_rpe']
+   ].map(([name,key])=>[name,...pair.map(x=>num(x[key]))]))
+}
 function draw(){
+ drawStaffing()
  let list=panel.filter(x=>x.fiscal_year===el('yr').value), key=el('measure').value
  el('annual').innerHTML='<h2>'+el('measure').selectedOptions[0].text+' in FY'+el('yr').value+'</h2>'+bars(list.map(x=>[x.company_name,x[key]?+x[key]:null]),'%')+table(['Provider','Revenue (M)','Per employee','Count basis'],list.map(x=>[x.company_id,x.currency+' '+fmt(x.revenue/1e6),x.revenue_per_employee?x.currency+' '+fmt(+x.revenue_per_employee):'N/A',x.headcount_basis]))
  let e=events.filter(x=>el('country').value==='All'||x.country===el('country').value)

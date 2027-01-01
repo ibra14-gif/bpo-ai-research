@@ -149,7 +149,7 @@ TaskUs recorded a 17.66 percentage point margin decline in 2021 followed by a 15
 
 # Revenue per worker depends on the denominator
 
-At TaskUs, revenue per employee recovered by 7.15% in FY2025 but remained 10.80% below its FY2020 value. Both statements are true. The first measures one year of recovery. The second spans the company’s expansion from roughly 23,600 to 65,500 workers.
+Using approximate year-end counts, TaskUs revenue per employee rose 7.15% in FY2025 but remained 10.80% below FY2020. The table uses this method for all five groups.
 
 | Group | FY2020 per worker | FY2025 per worker | Change |
 |---|---:|---:|---:|
@@ -159,17 +159,17 @@ At TaskUs, revenue per employee recovered by 7.15% in FY2025 but remained 10.80%
 | TTEC | USD 31,955 | USD 41,900 | +31.12% |
 | TaskUs | USD 20,256 | USD 18,069 | −10.80% |
 
-### Where the ratio breaks down
+### TaskUs sensitivity to hiring dates
 
-The numerator covers a full year. The denominator captures headcount at year end. A late acquisition can add employees to the closing count while contributing only a few months of sales. A shift into higher priced services can raise the ratio with no improvement in handling time.
+A December hire counts as much as a January hire at year end. Using the mean of consecutive December counts gives estimated staffing of 53,600 in FY2024 and 62,250 in FY2025. Revenue per employee rises from USD 18,563 to USD 19,013 (+2.42%), versus USD 16,864 to USD 18,069 (+7.15%) at year end.
 
-Of 30 observations, nine have reported counts without an approximation marker and 19 use approximate counts. Genpact disclosed more than 146,500 workers in 2025 and TTEC more than 60,000 in 2023. Both ratios remain missing. This leaves 28 levels and 22 consecutive changes.
+The gap is 4.72 percentage points using unrounded ratios. Neither method captures actual monthly staffing. Lower bounds for Genpact in 2025 and TTEC in 2023 leave 28 year-end ratios and 22 annual changes.
 
 ### A better test for the pilot
 
-Count paid hours across initial handling, escalation and repeat contacts per 1,000 accepted resolutions. Compare cases of similar complexity on the same channel. Track quality separately so that faster closures cannot disguise a larger backlog.
+Compare paid hours per 1,000 verified resolutions for similar cases on the same channel. Include repeat contacts and check service quality.
 
-> Sources · Workforce disclosures in the financial panel and annual performance view. Counts refer to group employees. Billing FTEs belong to the contract model.
+> Sources · Company filings and SQL headcount_sensitivity. TaskUs reported about 48,200, 59,000 and 65,500 employees at the end of FY2023, FY2024 and FY2025.
 
 ---
 

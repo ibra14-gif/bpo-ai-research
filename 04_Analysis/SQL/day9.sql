@@ -35,6 +35,31 @@ SELECT financial_key, company_id, company_name, fiscal_year, fiscal_end, currenc
        END AS ai_services_share_pct
 FROM changes LEFT JOIN activities USING (financial_key);
 
+-- Compare year-end staffing with an estimate based on two consecutive closes.
+-- Require all three consecutive counts for growth in the estimated series.
+CREATE VIEW headcount_sensitivity AS
+WITH levels AS (
+  SELECT f.company_id, f.company_name, f.fiscal_year, f.currency, f.revenue,
+         p.employee_count AS opening_count, f.employee_count AS closing_count,
+         (p.employee_count + f.employee_count) / 2.0 AS estimated_count,
+         f.revenue * 1.0 / NULLIF(f.employee_count, 0) AS closing_rpe,
+         f.revenue * 2.0 / NULLIF(p.employee_count + f.employee_count, 0) AS estimated_rpe
+  FROM financial_panel f LEFT JOIN financial_panel p
+    ON p.company_id=f.company_id AND p.fiscal_year=f.fiscal_year-1
+), changes AS (
+  SELECT a.*, 100*(a.closing_rpe/NULLIF(b.closing_rpe,0)-1) AS closing_growth,
+         100*(a.estimated_rpe/NULLIF(b.estimated_rpe,0)-1) AS estimated_growth
+  FROM levels a LEFT JOIN levels b ON a.company_id=b.company_id
+    AND a.currency=b.currency AND b.fiscal_year=a.fiscal_year-1
+)
+SELECT company_id, company_name, fiscal_year, currency, revenue,
+       opening_count, closing_count, estimated_count,
+       ROUND(closing_rpe,2) AS closing_rpe, ROUND(estimated_rpe,2) AS estimated_rpe,
+       ROUND(closing_growth,4) AS closing_growth_pct,
+       ROUND(estimated_growth,4) AS estimated_growth_pct,
+       ROUND(closing_growth-estimated_growth,4) AS gap_pp
+FROM changes;
+
 -- Five compounding intervals. No interpolation for missing worker counts.
 CREATE VIEW company_trends AS
 SELECT a.company_id, a.company_name, a.currency,

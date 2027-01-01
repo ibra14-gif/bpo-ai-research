@@ -17,7 +17,7 @@ implementation_year measurement_year sample_size start_year end_year reference_y
 publication_year'''.split())
 REALS = set('''operating_margin revenue_growth revenue_per_employee automation_rate
 productivity_change cost_savings value upper_value satisfaction_rate'''.split())
-ORDER = dict(annual_performance='company_id,fiscal_year', company_trends='revenue_cagr_pct DESC',
+ORDER = dict(headcount_sensitivity='company_id,fiscal_year', annual_performance='company_id,fiscal_year', company_trends='revenue_cagr_pct DESC',
              ai_reporting='report_year,adoption_stage,link_status', indonesia_events='event_id,metric_id',
              csat_comparison='event_id', case_review='case_id', staffing_evidence='id')
 
@@ -86,6 +86,20 @@ def verify(results):
             tolerance = 0.005001 if scale == 1 else 0.000051
             check(actual is None if not p[raw] else actual is not None and
                   math.isclose(actual, float(p[raw])*scale, abs_tol=tolerance), (p['financial_key'], col))
+    sensitivity = results['headcount_sensitivity']
+    check(len(sensitivity) == len(annual), 'headcount coverage')
+    for a, s in zip(annual, sensitivity):
+        check(s['closing_growth_pct'] == a['rpe_growth_pct'], 'original growth')
+        company, year = s['company_id'], s['fiscal_year']
+        counts = [panel.get(f'{company}-{year-i}', {}).get('employee_count') for i in range(3)]
+        if not all(counts):
+            check(s['estimated_growth_pct'] is None and s['gap_pp'] is None, (company,year))
+        else:
+            end, start, prior = map(int, counts)
+            ratio = s['revenue'] / int(panel[f'{company}-{year-1}']['revenue'])
+            growth = 100 * (ratio * (start+prior) / (end+start) - 1)
+            check(abs(s['estimated_growth_pct']-growth)<0.000051, (company,year))
+            check(abs(s['gap_pp']-(100*(ratio*start/end-1)-growth))<0.000051,'gap')
     check(len(results['company_trends']) == 5, 'companies')
     for r in results['company_trends']:
         growth = (r['revenue_2025']/r['revenue_2020'])**0.2 - 1

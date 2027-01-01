@@ -72,6 +72,23 @@ for c in firms: print('Without',c,corr([r for r in rows if r['company_id']!=c]))
 md('## Review unusual years\nRank absolute changes in margin in percentage points. Review disclosures before excluding any observations.')
 run("""for r in sorted((r for r in rows if r['margin_change_pp']),key=lambda r:-abs(float(r['margin_change_pp'])))[:5]:
     print(r['financial_key'],r['margin_change_pp'],'pp',r['impairment_usd'] or 'no impairment flag',r['acquisition_note'])""")
+md('## TaskUs: how much does the headcount measure matter?\nUse the previous December count as the opening estimate. Averaging the opening and closing counts gives each endpoint equal weight. Monthly staffing and hours worked remain unknown.')
+run("""task = {int(r['fiscal_year']): r for r in series['TASK']}
+sensitivity = load('04_Analysis/SQL/results/headcount_sensitivity.csv')
+sql = next(r for r in sensitivity if r['company_id']=='TASK' and r['fiscal_year']=='2025')
+rates = []
+for year in (2024, 2025):
+    start = int(task[year-1]['employee_count'])
+    end = int(task[year]['employee_count'])
+    revenue = int(task[year]['revenue'])
+    rates.append([revenue/end, revenue/((start+end)/2)])
+    print(f'FY{year} | closing {end:,} | estimated mean {(start+end)/2:,.0f} | USD per employee {rates[-1][0]:,.2f} vs {rates[-1][1]:,.2f}')
+closing, estimated = [100*(new/old-1) for old,new in zip(*rates)]
+gap = closing - estimated
+for field, value in zip(['closing_growth_pct','estimated_growth_pct','gap_pp'], [closing,estimated,gap]):
+    assert abs(float(sql[field])-value)<0.000051
+print(f'Growth: {closing:.4f}% vs {estimated:.4f}%. Difference: {gap:.4f} percentage points.')""")
+md('Both methods show growth. The size depends on the staffing measure. Neither calculation isolates changes in individual productivity or the effect of AI.')
 md('## Is there an AI treatment date?')
 run("""events=load('03_Data/Clean/ai_events.csv')
 linked=[e for e in events if e['financial_key']]

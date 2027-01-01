@@ -1,0 +1,26 @@
+A customer calls twice about the same parcel. Should the store pay its customer service provider twice?
+
+On Monday, the customer asks, “Where’s my parcel?” The agent checks the tracking page, confirms delivery is due that day and closes the ticket.
+
+On Tuesday, the parcel still hasn’t arrived. Another agent opens a new ticket and contacts the courier.
+
+The store now has two tickets for one parcel. The customer is still waiting.
+
+I used this example in my independent research on business process outsourcing (BPO) as an Information Systems student.
+
+One finding stood out. In ISG’s 2026 survey of 250 respondents, 52% agreed that their provider met service targets while operational problems persisted.
+
+So what should the store pay for?
+
+At a hypothetical IDR 9,500 per call, the two conversations cost IDR 19,000. If the contract pays per resolved issue, the first question is whether both calls concern the same request.
+
+I’d check what the agent promised. An accurate tracking update on Monday and a missed delivery on Tuesday could be separate tasks. A second call about an unfulfilled promise would send me back to the original ticket.
+
+For a pilot, I’d review repeat contacts over seven days before approving the fee. I’d also check how often the customer had to follow up after the courier took over.
+
+My research on service targets and customer experience is on page 9.
+https://bpo-ai-research.vercel.app/research.pdf#page=9
+
+If the provider’s job is to pass the case to the courier, would you pay when the courier accepts it or when the parcel arrives?
+
+#CustomerExperience #BPO #ServiceOperations

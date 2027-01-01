@@ -11,6 +11,8 @@ TaskUs · Revenue per employee, 2020–2025 · [English PDF](09_LinkedIn_Content
 
 TaskUs · Does selling AI mean using AI? · [English PDF](09_LinkedIn_Content/Post_03_AI_Adoption/Ready_EN/What_Counts_as_AI_Adoption.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_03_AI_Adoption/Ready_ID/Kapan_AI_Disebut_Sudah_Digunakan.pdf)
 
+Customer service · Two calls. One parcel. Should the store pay twice? · [English PDF](09_LinkedIn_Content/Post_04_Repeat_Calls/Ready_EN/Two_Calls_One_Parcel.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_04_Repeat_Calls/Ready_ID/Dua_Telepon_Satu_Paket.pdf)
+
 [AI activity register (Excel)](03_Data/Processed/BPO_AI_Adoption.xlsx) · [Explore the evidence](https://bpo-ai-research.vercel.app/dashboard#evidence)
 
 [Compare headcount methods](https://bpo-ai-research.vercel.app/dashboard#headcount) · [Sensitivity data](04_Analysis/SQL/results/headcount_sensitivity.csv)
@@ -61,6 +63,6 @@ python verify_release.py
 python build_site.py
 ```
 
-The scripts replace generated data, notebook and dashboard files. Review the Excel assumptions, slides and report separately after changing inputs. Open `index.html` locally to explore the portfolio. The static site build stages sixteen public files in `dist/bpo-ai-research` for Vercel.
+The scripts replace generated data, notebook and dashboard files. Review the Excel assumptions, slides and report separately after changing inputs. Open `index.html` locally to explore the portfolio. The static site build stages eighteen public files in `dist/bpo-ai-research` for Vercel.
 
 **Ibrahim** · Information Systems student, Universitas Pembangunan Nasional “Veteran” Yogyakarta

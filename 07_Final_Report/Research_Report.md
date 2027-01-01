@@ -321,9 +321,11 @@ The supplier offers two alternatives. One pays IDR 9,500 per accepted case. The 
 
 The outcome price earns IDR 4,500 more per accepted case. It overtakes the retainer at 88,889 accepted cases, the first whole case above 400 million divided by 4,500. At 85% acceptance the retainer earns IDR 17.5 million more. At 95% the outcome offer earns IDR 27.5 million more.
 
-### A price floor for negotiation
+### Can both sides gain from a new price?
 
-At the pilot cost of IDR 790 million and 95,000 accepted cases, the supplier needs at least IDR 8,316 per case to cover costs in whole rupiah. To preserve the original IDR 150 million contribution, the floor rises to IDR 9,895. The proposed IDR 9,500 covers delivery but falls short of that target. Extra rework would raise both floors.
+At 95,000 accepted cases, IDR 9,500 yields a bill of IDR 902.5M. This saves IDR 97.5M versus manual staffing but costs IDR 102.5M more than staffing with AI. At IDR 790M in costs, breaking even takes IDR 8,316 per case. Keeping the manual IDR 150M contribution takes IDR 9,895.
+
+To beat the IDR 800M staffing bill, the buyer can pay at most IDR 8,421 per case. Keeping the supplier’s IDR 10M contribution requires at least IDR 8,422. With volume and costs fixed, price alone cannot improve both sides. Test whether fewer repeat contacts reduce costs.
 
 > Model · Summary C6:F19. Each column uses the same cost for all three offers. Only the acceptance rate changes between Pilot and Rework. The scenarios are illustrations, without estimated probabilities.
 

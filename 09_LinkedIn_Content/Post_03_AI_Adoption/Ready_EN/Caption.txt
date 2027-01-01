@@ -1,22 +1,16 @@
-TaskUs earned $214.2 million from AI Services in 2025. Could I tell from that figure whether AI made its own employees more productive?
+Imagine two support teams handling 100 similar cases each. With AI, average handling time is six minutes instead of eight. But 18 customers need help again, compared with 10 on the other team.
 
-That question came up during my independent research as an Information Systems student. I used SQL to match public reports of AI activity with financial results from five outsourcing companies.
+Which team delivered better service?
 
-AI Services accounted for 18.1% of TaskUs revenue. That figure tells me what clients paid for services that support their AI systems.
+That example is hypothetical. In my research, I faced a similar question about what the numbers can tell us.
 
-To understand how people actually use AI at work, I needed to look at individual teams.
+TaskUs reported $214.2 million in AI Services revenue in 2025, or 18.1% of sales. That tells me what clients bought. I still wanted to know when employees started using AI.
 
-Take MoneyLion. When TaskUs announced its AssistAI tool in February 2024, MoneyLion’s team was already using it to find answers in company documents.
+I matched 13 public records to financial data. None confirmed the year of first use.
 
-If I’d used the announcement date to compare performance before and after adoption, some of the “before” cases could already have involved AI.
+What would you measure before expanding AI to another team?
 
-I tracked 18 activities. Of those, 13 matched a provider and fiscal year in my 2020–2025 sample. I couldn’t confirm the year of first use for any of those 13.
-
-For a support team, I’d start with the first real customer ticket handled with AI. Then I’d track how often agents used it and whether customers had to come back about the same issue.
-
-Explore the activity records and sources here.
+Explore the records.
 https://bpo-ai-research.vercel.app/dashboard#evidence
 
-Imagine average handling time fell from eight minutes to six, but more customers had to call back. What would you check before rolling AI out to the rest of the team?
-
-#DataAnalytics #AIAdoption #BPO
+#AIAdoption #DataAnalytics #CustomerExperience

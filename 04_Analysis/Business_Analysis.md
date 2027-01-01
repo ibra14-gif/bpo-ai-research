@@ -66,3 +66,13 @@ Pemilik operasi klien menetapkan kasus valid pada hari 1–30. Supervisor vendor
 ## Bukti lanjutan
 
 Tidak ada narasumber primer dalam versi ini. Tinjau [protokol wawancara](../05_Primary_Research/Interview_Guide/Guide.md) sebelum memperbarui H1–H7. Temuan sekunder dan syarat yang dapat mengubah keputusan ada di [laporan](../07_Final_Report/Research_Report.md).
+
+## Batas tarif uji coba di Indonesia
+
+Dalam simulasi 100.000 kasus per bulan, otomatisasi 20% dan 95.000 kasus disetujui, tagihan Rp902,5 juta menghemat Rp97,5 juta dibanding kondisi tanpa AI. Dibanding kontrak 80 staf dengan AI, tagihan naik Rp102,5 juta. Biaya layanan kedua skema dengan AI sama, Rp790 juta.
+
+Agar tagihan di bawah Rp800 juta, tarif tertinggi dalam rupiah bulat adalah Rp8.421. Agar kontribusi penyedia setidaknya Rp10 juta, tarif minimum Rp8.422. Pada Rp8.421 tagihan Rp799.995.000, sehingga kontribusi turun Rp5.000. Pada Rp8.422 tagihan Rp800.090.000. Tanpa pembulatan pun, satu titik impas hanya mempertahankan posisi keduanya. Penghematan bersama memerlukan perubahan biaya atau hasil layanan.
+
+Ambang penutup biaya adalah Rp8.316 dan ambang untuk mempertahankan kontribusi sebelum AI Rp150 juta adalah Rp9.895. Periksa biaya transisi dan pekerjaan ulang sebelum menyepakati tarif. Masa tunggu tujuh hari merupakan usulan. Keluhan yang sama dibuka kembali, sedangkan permintaan berbeda pada pesanan yang sama dapat menjadi tugas terpisah.
+
+[Data empat skenario](Python/pricing_thresholds.csv) dihasilkan dengan `python 04_Analysis/Python/pricing_thresholds.py` dari nilai tersimpan Summary C6:F19 dalam Contract_Model.xlsx. Kolom selisih memakai tagihan per kasus dikurangi pembanding. Tarif dinyatakan per kasus yang disetujui, nilai lain per bulan. Batas kontribusi skema staf memakai biaya yang sama untuk kedua opsi di setiap skenario.

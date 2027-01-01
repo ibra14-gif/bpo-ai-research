@@ -1,26 +1,14 @@
-Pendapatan per karyawan TaskUs tumbuh 7,15% pada 2025.
+Pendapatan per karyawan TaskUs naik 7,15% pada 2025. Saat saya hitung ulang, hasilnya 2,42%.
 
-Ketika saya mengubah cara menghitung jumlah karyawan, hasilnya menjadi 2,42%.
+Pendapatan dan tahunnya sama. Yang saya ubah hanya cara menghitung jumlah karyawan.
 
-Perusahaan, pendapatan, dan periode yang saya bandingkan tetap sama. Mengapa hasilnya bisa berbeda sejauh itu?
+Bayangkan dua rekan kerja. Yang satu bergabung pada Januari, yang lain baru masuk Desember. Kalau kita menghitung karyawan pada 31 Desember, keduanya punya bobot yang sama.
 
-Sebagai mahasiswa Sistem Informasi, saya menggunakan SQL dan Python untuk membandingkan lima perusahaan alih daya dalam riset mandiri. Pertumbuhan jumlah karyawan TaskUs menarik perhatian saya.
+Dalam riset mandiri tentang perusahaan alih daya, saya membandingkan angka akhir tahun dengan rata-rata jumlah karyawan pada awal dan akhir tahun. Keduanya masih menyisakan pertanyaan tentang berapa lama tiap orang bekerja.
 
-Bayangkan dua orang yang tercatat sebagai karyawan pada 31 Desember. Yang satu masuk pada Januari, yang lain pada Desember. Keduanya dihitung satu orang, padahal masa kerja mereka tahun itu berbeda sebelas bulan.
+Kalau Anda mempresentasikan hasilnya kepada manajemen, angka mana yang Anda pilih? Keterbatasan apa yang perlu Anda jelaskan?
 
-Saya mencoba dua cara menghitung pendapatan per karyawan.
-
-Dengan jumlah karyawan akhir tahun, hasilnya naik dari USD 16.864 pada 2024 menjadi USD 18.069 pada 2025. Pertumbuhannya 7,15%.
-
-Dengan rata-rata jumlah karyawan awal dan akhir tahun, hasilnya naik dari USD 18.563 menjadi USD 19.013. Pertumbuhannya 2,42%.
-
-Metode kedua juga punya keterbatasan. Tanpa data bulanan, saya hanya bisa memperkirakan rata-rata jumlah karyawan sepanjang tahun.
-
-Kedua metode menunjukkan pertumbuhan. Namun, apakah tim layanan pelanggan makin efisien dalam menyelesaikan masalah? Untuk menjawabnya, saya akan membandingkan jam kerja berbayar per 1.000 kasus yang benar-benar selesai, termasuk waktu untuk menangani panggilan berulang.
-
-Anda bisa membandingkan kedua metode berdasarkan perusahaan dan tahun di sini.
+Bandingkan kedua metode di lima perusahaan.
 https://bpo-ai-research.vercel.app/dashboard#headcount
-
-Kalau Anda diminta menyajikan pendapatan per karyawan kepada manajemen, jumlah karyawan mana yang akan Anda pakai sebagai pembagi? Mengapa?
 
 #DataAnalytics #BusinessIntelligence #BPO

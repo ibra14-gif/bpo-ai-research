@@ -8,6 +8,7 @@ from urllib.parse import urlsplit
 root = Path(__file__).resolve().parent
 out = root / 'dist' / 'bpo-ai-research'
 files = {
+    '04_Analysis/Python/pricing_thresholds.csv': 'pricing-thresholds.csv',
     'index.html': 'index.html',
     '06_Visualization/Dashboard.html': 'dashboard.html',
     '07_Final_Report/headset.png': 'headset.png',

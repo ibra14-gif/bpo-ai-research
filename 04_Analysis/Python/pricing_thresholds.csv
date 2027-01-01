@@ -1,0 +1,5 @@
+scenario,accepted_cases,delivery_cost_idr,staffing_invoice_idr,outcome_invoice_idr,outcome_minus_staffing_idr,outcome_minus_manual_idr,max_rate_below_staffing_idr,min_rate_match_staffing_contribution_idr,min_rate_break_even_idr,min_rate_preserve_manual_contribution_idr
+Manual,100000,850000000,1000000000,950000000,-50000000,-50000000,9999,10000,8500,10000
+Pilot,95000,790000000,800000000,902500000,102500000,-97500000,8421,8422,8316,9895
+Rework,85000,790000000,800000000,807500000,7500000,-192500000,9411,9412,9295,11059
+Scale,95000,690000000,600000000,902500000,302500000,-97500000,6315,6316,7264,8843

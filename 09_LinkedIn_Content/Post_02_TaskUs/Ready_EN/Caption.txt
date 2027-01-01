@@ -1,26 +1,14 @@
-TaskUs revenue per employee grew 7.15% in 2025.
+TaskUs revenue per employee grew 7.15% in 2025. I ran the calculation again and got 2.42%.
 
-I changed how I counted employees and got 2.42%.
+Same revenue. Same year. I changed how I counted employees.
 
-The company, revenue and reporting period stayed the same. Why did one choice make such a difference?
+Imagine two colleagues on the payroll on December 31. One started in January, the other in December. A year-end count gives them equal weight.
 
-As an Information Systems student, I used SQL and Python to compare five outsourcing providers for an independent research project. TaskUs stood out when I looked at how quickly its workforce grew.
+For my independent research on outsourcing, I compared that count with the average of the opening and closing figures. Neither method tells me exactly how long people worked.
 
-Imagine two people on the payroll on December 31. One joined in January, the other in December. Each counts as one employee, even though one worked eleven months longer.
+If you were presenting these results to management, which figure would you use, and what would you tell them it leaves out?
 
-I tried two ways to calculate annual revenue per employee.
-
-Using year-end headcount, I got $16,864 in 2024 and $18,069 in 2025. That’s 7.15% growth.
-
-Using the average of the opening and closing counts, I got $18,563 and $19,013. That’s 2.42% growth.
-
-The second method is an estimate. I didn’t have monthly staffing figures, so I couldn’t see exactly when people joined or left.
-
-Both methods show growth. Neither tells me whether a customer service team got better at solving problems. For that, I’d compare paid hours per 1,000 verified resolutions, including repeat calls.
-
-You can compare the two methods by company and year here.
+Compare the two methods across five companies.
 https://bpo-ai-research.vercel.app/dashboard#headcount
-
-If you were presenting revenue per employee to management, which headcount would you use, and why?
 
 #DataAnalytics #BusinessIntelligence #BPO

@@ -1,22 +1,18 @@
-Pada 2025, TaskUs membukukan pendapatan USD 214,2 juta dari AI Services. Bisakah angka itu menjawab apakah AI membuat karyawannya lebih produktif?
+Bayangkan dua tim yang masing-masing menangani 100 kasus sejenis. Tim yang memakai AI rata-rata butuh enam menit per kasus. Tim lain butuh delapan menit.
 
-Pertanyaan ini muncul dalam riset mandiri saya sebagai mahasiswa Sistem Informasi. Saya menggunakan SQL untuk mencocokkan laporan aktivitas AI dengan data keuangan lima perusahaan alih daya.
+Namun, 18 pelanggan tim pertama perlu menghubungi tim lagi. Di tim kedua, hanya 10.
 
-AI Services menyumbang 18,1% pendapatan TaskUs. Angka ini menunjukkan berapa yang dibayar klien untuk layanan yang mendukung sistem AI mereka.
+Tim mana yang memberi layanan lebih baik?
 
-Untuk memahami bagaimana karyawan memakai AI sehari-hari, saya perlu melihat cara kerja timnya.
+Contoh tadi rekaan. Saat meneliti TaskUs, saya juga harus memilah angka yang bisa menjawab pertanyaan saya.
 
-Contohnya tim MoneyLion. Saat TaskUs mengumumkan AssistAI pada Februari 2024, tim itu sudah memakainya untuk mencari jawaban dalam dokumen perusahaan.
+Pada 2025, pendapatan AI Services mencapai USD 214,2 juta atau 18,1% dari pendapatan TaskUs. Angka ini menjelaskan apa yang dibeli klien. Kapan karyawan mulai memakai AI?
 
-Kalau tanggal pengumuman saya jadikan patokan untuk membandingkan kinerja sebelum dan sesudah adopsi, sebagian kasus dalam periode “sebelum” mungkin sudah ditangani dengan AI.
+Dari 13 catatan publik yang saya cocokkan dengan data keuangan, belum ada yang memastikan tahun pertama pemakaian.
 
-Dari 18 aktivitas yang saya catat, 13 cocok dengan perusahaan dan tahun buku dalam sampel 2020–2025. Untuk 13 catatan itu, saya belum bisa memastikan tahun pertama pemakaian AI.
+Apa yang akan Anda ukur sebelum memperluas penggunaan AI?
 
-Kalau meneliti tim layanan pelanggan, saya akan mulai dari tiket pelanggan pertama yang ditangani dengan AI. Lalu saya akan mengukur seberapa sering agen memakainya dan apakah pelanggan perlu menghubungi tim lagi untuk masalah yang sama.
-
-Daftar aktivitas dan sumbernya bisa dilihat di sini.
+Lihat data dan sumbernya.
 https://bpo-ai-research.vercel.app/dashboard#evidence
 
-Bayangkan rata-rata waktu penanganan turun dari delapan menit menjadi enam menit, tetapi lebih banyak pelanggan harus menelepon kembali. Apa yang akan Anda periksa sebelum memperluas penggunaan AI ke seluruh tim?
-
-#DataAnalytics #AIAdoption #BPO
+#AIAdoption #DataAnalytics #CustomerExperience

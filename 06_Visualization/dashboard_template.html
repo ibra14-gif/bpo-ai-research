@@ -9,7 +9,7 @@ body{border-top:7px solid #174cb8}h1{max-width:760px}main>small{letter-spacing:1
 <label>Automation <input id="auto" type="range" min="0" max="60" value="20"> <output id="av"></output></label>
 <label>Acceptance <input id="accept" type="range" min="0" max="100" value="95"> <output id="bv"></output></label>
 <article id="model" aria-live="polite"></article>
-<details><summary>Pricing and cost assumptions</summary>One FTE handles 1,000 manual cases at IDR 7M payroll and IDR 10M fee. Fixed costs are IDR 150M plus IDR 40M when automation is active and IDR 2,000 per automated case. Outcome fees are IDR 9,500 per accepted case. Hybrid pricing combines IDR 400M with IDR 5,000 per accepted case. Payroll adjusts immediately. Repeat work has no additional cost in this scenario.</details></section>
+<a href="../04_Analysis/Python/pricing_thresholds.csv">Download four pricing scenarios (CSV)</a><details><summary>Pricing and cost assumptions</summary>One FTE handles 1,000 manual cases at IDR 7M payroll and IDR 10M fee. Fixed costs are IDR 150M plus IDR 40M when automation is active and IDR 2,000 per automated case. Outcome fees are IDR 9,500 per accepted case. Hybrid pricing combines IDR 400M with IDR 5,000 per accepted case. Payroll adjusts immediately. Repeat work has no additional cost in this scenario.</details></section>
 <section hidden>
 <h2>How much does the headcount method change growth?</h2>
 <label>Provider <select id="firm"></select></label>
@@ -61,7 +61,11 @@ function draw(){
  el('activities').innerHTML='<h2>'+e.length+' activities, '+e.filter(x=>x.implementation_year).length+' with a known start year</h2>'+table(['Provider','Report','Activity','Stage'],e.map(x=>[x.company_name,x.report_year,'<a href="'+x.source_url+'">'+x.initiative+'</a>',x.adoption_stage]))
  const a=el('auto').value/100,q=el('accept').value/100,c=700*(1-a)+150+(a?40:0)+200*a
  el('av').textContent=el('auto').value+'%';el('bv').textContent=el('accept').value+'%'
- el('model').innerHTML='<h2>Monthly contribution in IDR millions</h2>'+bars([['FTE',1000*(1-a)-c],['Outcome',950*q-c],['Hybrid',400+500*q-c]],'')+'<p>Cost of delivery is IDR '+fmt(c)+'M. '+(q?'To retain the manual FTE contribution of IDR 150M, charge at least IDR '+fmt(Math.ceil((c+150)*10/q))+' per accepted case.':'No outcome fee can cover costs with zero accepted cases.')+'</p>'
+ const accepted=Number(el('accept').value)*1000, staff=(100-el('auto').value)*10000000
+ const invoice=accepted*9500
+ const compare=base=> 'IDR '+fmt(Math.abs(invoice-base)/1e6)+'M '+(invoice>base?'above':invoice<base?'below':'difference from')
+ const prices=accepted?'<h3>Same cases, two invoices</h3><p>At IDR 9,500 per accepted case the bill is IDR '+fmt(invoice/1e6)+'M. That is '+compare(staff)+' staffing at this automation level and '+compare(1e9)+' manual staffing.</p><p>To pay less than the staffing bill, the buyer can offer at most <b>IDR '+fmt(Math.floor((staff-1)/accepted))+'</b> per case. To keep the same staffing contribution, the provider needs at least <b>IDR '+fmt(Math.ceil(staff/accepted))+'</b>. With the same costs and volume, a new rate alone cannot improve both sides.</p>':''
+ el('model').innerHTML='<h2>Monthly contribution in IDR millions</h2>'+bars([['FTE',1000*(1-a)-c],['Outcome',950*q-c],['Hybrid',400+500*q-c]],'')+'<p>Cost of delivery is IDR '+fmt(c)+'M. '+(q?'To retain the manual FTE contribution of IDR 150M, charge at least IDR '+fmt(Math.ceil((c+150)*10/q))+' per accepted case.':'No outcome fee can cover costs with zero accepted cases.')+'</p>'+prices
 }
 document.oninput=draw;draw()
 </script></html>

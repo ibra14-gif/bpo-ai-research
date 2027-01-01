@@ -118,7 +118,7 @@ for lang in ('EN','ID'):
     text=read(folder/'Caption.txt').replace(',','.')
     check('7.15%' in text and '2.42%' in text and 'dashboard#headcount' in text,folder)
     source=read(folder.parent/'Source'/f'Carousel_{lang}.html').replace(',','.')
-    check(all(pct in source for pct in ['7.15%','2.42%','10.80%']),folder)
+    check(all(pct in source for pct in ['7.15%','2.42%','16.1%']),folder)
     folder=posts/'Post_03_AI_Adoption'/('Ready_'+lang)
     check(len(re.findall(rb'/Type\s*/Page\b',next(folder.glob('*.pdf')).read_bytes()))==6,folder)
     text=read(folder/'Caption.txt').replace(',','.')
@@ -126,9 +126,27 @@ for lang in ('EN','ID'):
     folder=posts/'Post_04_Repeat_Calls'/('Ready_'+lang)
     check(len(re.findall(rb'/Type\s*/Page\b',next(folder.glob('*.pdf')).read_bytes()))==6,folder)
     text=read(folder/'Caption.txt')
-    check('52%' in text and '250' in text and 'https://bpo-ai-research.vercel.app/research.pdf#page=9' in text,folder)
+    source=read(folder.parent/'Source'/f'Carousel_{lang}.html')
+    check('52%' in source and '250' in source and 'https://bpo-ai-research.vercel.app/research.pdf#page=9' in text,folder)
+    check(not re.search(r'\b(toko|store)\b',source+text,re.I),folder)
     folder=posts/'Post_05_Indonesia_Pilot'/('Ready_'+lang)
     check(len(re.findall(rb'/Type\s*/Page\b',next(folder.glob('*.pdf')).read_bytes()))==6,folder)
     text=read(folder/'Caption.txt').replace(',','.')
     check(all(v in text for v in ['102.5','902.5','800','95%','85%','https://bpo-ai-research.vercel.app/dashboard#simulator']),folder)
+    source=read(folder.parent/'Source'/f'Carousel_{lang}.html').replace('.',',')
+    check('8,421' in source and '8,422' in source,folder)
+    for post in posts.glob('Post_0[2-5]*'):
+        story=read(post/'Source'/f'Carousel_{lang}.html')
+        copy=read(post/f'Ready_{lang}/Caption.txt')
+        check('undefined' not in story and story.count('<section')==6,post)
+        check(100<=len(copy.split())<=150 and copy.count('https://')==1,post)
+thresholds=rows('04_Analysis/Python/pricing_thresholds.csv')
+check([r['scenario'] for r in thresholds]==['Manual','Pilot','Rework','Scale'],'pricing scenarios')
+for col,r in zip('CDEF',thresholds):
+    n=int(values[col+'7'])
+    cost,staff,outcome=[round(float(values[col+str(k)])*1_000_000) for k in [8,9,10]]
+    check([int(x) for x in list(r.values())[1:]]==[
+        n,cost,staff,outcome,outcome-staff,outcome-round(float(values['C9'])*1_000_000),
+        (staff-1)//n, (staff+n-1)//n, (cost+n-1)//n, (cost+round(float(values['C12'])*1_000_000)+n-1)//n
+    ],r['scenario'])
 print('PASS: links, SQL snapshot, notebook charts, PDF pages, slide notes, workbook formulas and scenarios, Power BI field references and LinkedIn figures.')

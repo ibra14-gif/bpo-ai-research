@@ -7,13 +7,17 @@ Business process outsourcing in Indonesia and five global providers · FY2020–
 
 [Executive brief](07_Final_Report/Executive_Summary.pdf) · [Full report](07_Final_Report/Research_Report.pdf) · [Eight-page overview](09_LinkedIn_Content/Post_01_AI_Savings/Ready_EN/Who_captures_the_value_of_AI.pdf) · [Versi Indonesia](09_LinkedIn_Content/Post_01_AI_Savings/Ready_ID/Siapa_yang_Menikmati_Penghematan_AI.pdf) · [Executive slides](08_Presentation/Executive_Deck.pptx)
 
-TaskUs · Revenue per employee, 2020–2025 · [English PDF](09_LinkedIn_Content/Post_02_TaskUs/Ready_EN/TaskUs_Revenue_per_Employee.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_02_TaskUs/Ready_ID/TaskUs_Pendapatan_per_Karyawan.pdf)
+TaskUs · Revenue per employee · 7.15% or 2.42%? · [English PDF](09_LinkedIn_Content/Post_02_TaskUs/Ready_EN/TaskUs_Revenue_per_Employee.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_02_TaskUs/Ready_ID/TaskUs_Pendapatan_per_Karyawan.pdf)
 
-TaskUs · Does selling AI mean using AI? · [English PDF](09_LinkedIn_Content/Post_03_AI_Adoption/Ready_EN/What_Counts_as_AI_Adoption.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_03_AI_Adoption/Ready_ID/Kapan_AI_Disebut_Sudah_Digunakan.pdf)
+TaskUs · Faster service, more follow-ups? · [English PDF](09_LinkedIn_Content/Post_03_AI_Adoption/Ready_EN/What_Counts_as_AI_Adoption.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_03_AI_Adoption/Ready_ID/Kapan_AI_Disebut_Sudah_Digunakan.pdf)
 
-Customer service · Two calls. One parcel. Should the store pay twice? · [English PDF](09_LinkedIn_Content/Post_04_Repeat_Calls/Ready_EN/Two_Calls_One_Parcel.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_04_Repeat_Calls/Ready_ID/Dua_Telepon_Satu_Paket.pdf)
+Customer service · One parcel. Two calls. Should both be billed? · [English PDF](09_LinkedIn_Content/Post_04_Repeat_Calls/Ready_EN/Two_Calls_One_Parcel.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_04_Repeat_Calls/Ready_ID/Dua_Telepon_Satu_Paket.pdf)
 
-Indonesia pilot · Two invoices, one payment · [English PDF](09_LinkedIn_Content/Post_05_Indonesia_Pilot/Ready_EN/Two_Invoices_One_Payment.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_05_Indonesia_Pilot/Ready_ID/Dua_Tagihan_Satu_Pembayaran.pdf)
+Indonesia pilot · Same work, two prices · [English PDF](09_LinkedIn_Content/Post_05_Indonesia_Pilot/Ready_EN/Two_Invoices_One_Payment.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_05_Indonesia_Pilot/Ready_ID/Dua_Tagihan_Satu_Pembayaran.pdf)
+
+[Pricing thresholds (CSV)](04_Analysis/Python/pricing_thresholds.csv) · [Rebuild from Excel](04_Analysis/Python/pricing_thresholds.py)
+
+At 95,000 accepted cases, the illustrative IDR 902.5M invoice exceeds staffing with AI by IDR 102.5M but saves IDR 97.5M versus manual staffing. With the same delivery cost and volume, a price change alone cannot improve both parties’ finances.
 
 [AI activity register (Excel)](03_Data/Processed/BPO_AI_Adoption.xlsx) · [Explore the evidence](https://bpo-ai-research.vercel.app/dashboard#evidence)
 

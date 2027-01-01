@@ -1,26 +1,16 @@
-Pelanggan menelepon dua kali soal paket yang sama. Haruskah toko membayar penyedia layanan pelanggan dua kali?
+Satu paket. Dua panggilan. Apakah keduanya layak ditagihkan?
 
-Senin, pelanggan bertanya, “Paket saya di mana?” Agen mengecek status pengiriman, menyampaikan bahwa paket dijadwalkan tiba hari itu, lalu menutup tiket.
+Senin, pelanggan menelepon untuk menanyakan paketnya. Agen mengecek status pengiriman, menyampaikan bahwa paket dijadwalkan tiba hari itu, lalu menutup tiket.
 
-Selasa, paket belum tiba. Agen lain membuka tiket baru dan menghubungi kurir.
+Selasa, pelanggan menelepon lagi. Paketnya belum tiba.
 
-Sekarang ada dua tiket untuk satu paket. Pelanggan masih menunggu.
+Perusahaan e-commerce ini menggunakan jasa pihak ketiga untuk melayani pelanggan. Sebelum menyetujui tagihan kedua, saya ingin tahu apa yang dijanjikan agen pada hari Senin.
 
-Sebagai mahasiswa Sistem Informasi, saya memakai contoh ini dalam riset mandiri tentang alih daya proses bisnis (BPO).
+Memberikan informasi jadwal dan menelusuri paket yang terlambat bisa menjadi dua tugas berbeda. Namun, jika agen sudah berjanji menelusuri paket dan belum melakukannya, saya akan membuka kembali tiket pertama.
 
-Salah satu temuan yang menarik perhatian saya berasal dari survei ISG tahun 2026. Dari 250 responden, 52% setuju bahwa penyedia jasa mereka mencapai target layanan meski masalah operasional masih ada.
+Bukti apa yang Anda perlukan sebelum menyetujui tagihan kedua?
 
-Lalu, apa yang seharusnya dibayar toko?
-
-Misalkan tarifnya Rp9.500 per panggilan. Dua panggilan berarti tagihan Rp19.000. Kalau toko membayar per masalah yang selesai, kita perlu tahu dulu apakah pelanggan meminta hal yang sama.
-
-Saya akan memeriksa apa yang dijanjikan agen. Memberi informasi pelacakan yang akurat pada Senin dan menangani keterlambatan pada Selasa bisa menjadi dua tugas terpisah. Kalau pelanggan menelepon lagi karena janji kemarin belum dipenuhi, saya akan membuka kembali tiket awal.
-
-Untuk uji coba, saya mengusulkan masa tinjau tujuh hari sebelum tagihan disetujui. Saya juga ingin tahu berapa kali pelanggan harus menghubungi tim lagi setelah kasus diterima kurir.
-
-Pembahasan tentang target layanan dan pengalaman pelanggan ada di halaman 9 laporan saya.
+Saya membahas target layanan dan pengalaman pelanggan di halaman 9.
 https://bpo-ai-research.vercel.app/research.pdf#page=9
-
-Kalau tugas agen adalah meneruskan kasus ke kurir, kapan Anda akan menyetujui pembayaran? Saat kurir menerima kasus atau saat paket tiba?
 
 #CustomerExperience #BPO #ServiceOperations

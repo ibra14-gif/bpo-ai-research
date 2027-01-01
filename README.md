@@ -13,6 +13,8 @@ TaskUs · Does selling AI mean using AI? · [English PDF](09_LinkedIn_Content/Po
 
 Customer service · Two calls. One parcel. Should the store pay twice? · [English PDF](09_LinkedIn_Content/Post_04_Repeat_Calls/Ready_EN/Two_Calls_One_Parcel.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_04_Repeat_Calls/Ready_ID/Dua_Telepon_Satu_Paket.pdf)
 
+Indonesia pilot · Two invoices, one payment · [English PDF](09_LinkedIn_Content/Post_05_Indonesia_Pilot/Ready_EN/Two_Invoices_One_Payment.pdf) · [PDF Bahasa Indonesia](09_LinkedIn_Content/Post_05_Indonesia_Pilot/Ready_ID/Dua_Tagihan_Satu_Pembayaran.pdf)
+
 [AI activity register (Excel)](03_Data/Processed/BPO_AI_Adoption.xlsx) · [Explore the evidence](https://bpo-ai-research.vercel.app/dashboard#evidence)
 
 [Compare headcount methods](https://bpo-ai-research.vercel.app/dashboard#headcount) · [Sensitivity data](04_Analysis/SQL/results/headcount_sensitivity.csv)

@@ -1,0 +1,22 @@
+Same work. Same 100,000 customer cases. A monthly bill that’s IDR 102.5 million higher.
+
+That’s what happened in my Excel simulation when I changed how an online store pays its customer service provider.
+
+With AI handling 20% of cases, the store pays IDR 800 million for 80 full-time staff. At IDR 9,500 for each of 95,000 cases the store accepts as resolved, the bill rises to IDR 902.5 million.
+
+I’d renegotiate that rate. But first, I’d have both teams calculate two invoices for 90 days. The store would pay only the one under the current contract.
+
+For an Indonesian store, I’d start with “Where’s my parcel?”
+
+Suppose the courier takes over the investigation on Monday. On Wednesday, the customer calls again about the same parcel. Under my proposed seven-day rule, the case would reopen. It wouldn’t count as resolved yet.
+
+At this scale, 10,000 fewer accepted cases mean IDR 95 million less in monthly revenue for the provider, even if its costs stay the same.
+
+I’m an Information Systems student exploring business process outsourcing (BPO). I designed this pilot as part of my independent research. The figures are hypothetical, and the pilot hasn’t been run.
+
+Try it in the simulator. Keep automation at 20% and move acceptance from 95% to 85%.
+https://bpo-ai-research.vercel.app/dashboard#simulator
+
+If you ran the store, would you pay once the courier takes over, or wait until the customer gets an answer?
+
+#BPO #BusinessStrategy #CustomerExperience

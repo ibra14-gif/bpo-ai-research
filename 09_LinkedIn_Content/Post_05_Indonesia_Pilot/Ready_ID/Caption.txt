@@ -1,0 +1,22 @@
+Pekerjaannya sama, jumlahnya tetap 100.000 kasus. Kenapa tagihan bulanan toko bisa naik Rp102,5 juta?
+
+Di simulasi Excel saya, yang berubah hanya cara toko online membayar penyedia layanan pelanggan.
+
+Saat AI menangani 20% kasus, toko membayar Rp800 juta untuk 80 staf penuh waktu. Kalau tarifnya Rp9.500 per kasus dan toko menganggap 95.000 kasus sudah selesai, tagihannya jadi Rp902,5 juta.
+
+Menurut saya, tarif itu perlu dinegosiasikan ulang. Tapi sebelum menyepakati angka baru, saya ingin kedua pihak menghitung dua tagihan selama 90 hari. Toko tetap membayar satu tagihan sesuai kontrak yang berlaku.
+
+Untuk toko online di Indonesia, saya akan mulai dari pertanyaan “Paket saya di mana?”
+
+Misalnya, hari Senin pihak kurir mulai menelusuri paket. Hari Rabu pelanggan menelepon lagi soal paket yang sama. Dengan masa tunggu tujuh hari yang saya usulkan, kasus itu dibuka kembali dan belum bisa dihitung sebagai kasus selesai.
+
+Kalau jumlah kasus yang disetujui turun 10.000, pendapatan bulanan penyedia berkurang Rp95 juta meski biayanya tetap sama.
+
+Sebagai mahasiswa Sistem Informasi, saya merancang uji coba ini untuk riset mandiri tentang alih daya proses bisnis (BPO). Angka di atas berasal dari simulasi. Uji cobanya belum dijalankan.
+
+Coba pertahankan tingkat otomatisasi di 20%, lalu geser Acceptance dari 95% ke 85% di simulator ini.
+https://bpo-ai-research.vercel.app/dashboard#simulator
+
+Kalau kamu pemilik toko, kapan kamu bersedia membayar penyedia layanan? Saat kurir mengambil alih kasus atau setelah pelanggan mendapat jawaban?
+
+#BPO #BusinessStrategy #CustomerExperience

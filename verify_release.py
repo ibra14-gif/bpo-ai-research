@@ -127,4 +127,8 @@ for lang in ('EN','ID'):
     check(len(re.findall(rb'/Type\s*/Page\b',next(folder.glob('*.pdf')).read_bytes()))==6,folder)
     text=read(folder/'Caption.txt')
     check('52%' in text and '250' in text and 'https://bpo-ai-research.vercel.app/research.pdf#page=9' in text,folder)
+    folder=posts/'Post_05_Indonesia_Pilot'/('Ready_'+lang)
+    check(len(re.findall(rb'/Type\s*/Page\b',next(folder.glob('*.pdf')).read_bytes()))==6,folder)
+    text=read(folder/'Caption.txt').replace(',','.')
+    check(all(v in text for v in ['102.5','902.5','800','95%','85%','https://bpo-ai-research.vercel.app/dashboard#simulator']),folder)
 print('PASS: links, SQL snapshot, notebook charts, PDF pages, slide notes, workbook formulas and scenarios, Power BI field references and LinkedIn figures.')

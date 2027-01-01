@@ -26,6 +26,8 @@ files = {
     '09_LinkedIn_Content/Post_03_AI_Adoption/Ready_ID/Kapan_AI_Disebut_Sudah_Digunakan.pdf': 'ai-adoption-id.pdf',
     '09_LinkedIn_Content/Post_04_Repeat_Calls/Ready_EN/Two_Calls_One_Parcel.pdf': 'repeat-calls.pdf',
     '09_LinkedIn_Content/Post_04_Repeat_Calls/Ready_ID/Dua_Telepon_Satu_Paket.pdf': 'repeat-calls-id.pdf',
+    '09_LinkedIn_Content/Post_05_Indonesia_Pilot/Ready_EN/Two_Invoices_One_Payment.pdf': 'indonesia-pilot.pdf',
+    '09_LinkedIn_Content/Post_05_Indonesia_Pilot/Ready_ID/Dua_Tagihan_Satu_Pembayaran.pdf': 'indonesia-pilot-id.pdf',
 }
 repo = 'https://github.com/ibra14-gif/bpo-ai-research/blob/main/'
 out.mkdir(parents=True, exist_ok=True)
